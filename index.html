@@ -46,7 +46,7 @@
     };
   </script>
 
-  <link rel="stylesheet" href="assets/styles.css?v=20261219-2" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261221-1" />
 </head>
 <body class="bg-[#0f1416] text-[#1e201e] antialiased selection:bg-[#00ace5] selection:text-white">
 
@@ -667,13 +667,13 @@
     <div class="pointer-events-none absolute -left-32 bottom-10 h-80 w-80 rounded-full bg-[#fabc3f]/[0.07] blur-3xl"></div>
 
     <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
-      <div class="reveal flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
+      <div class="reveal flex flex-col justify-between gap-7 lg:flex-row lg:items-end">
         <div class="max-w-2xl">
-          <span class="inline-flex items-center gap-2 rounded-full border border-[#00ace5]/20 bg-white px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.22em] text-[#008cbf] shadow-sm">
-            <span class="h-1.5 w-1.5 rounded-full bg-[#00ace5]"></span>
-            Curated Fleet Portfolio · 11 Live Views
+          <span class="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#00ace5]/25 bg-white px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#008cbf] shadow-sm sm:px-4 sm:text-[11px] sm:tracking-[0.2em]">
+            <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00ace5]"></span>
+            <span>Fleet Portfolio · 11 Live Views</span>
           </span>
-          <h2 class="font-serif-luxury mt-4 text-4xl font-bold leading-tight text-[#1e201e] sm:text-5xl">
+          <h2 class="font-serif-luxury mt-4 text-3xl font-bold leading-[1.1] text-[#1e201e] sm:text-5xl">
             Inside the Dallas <span class="italic text-[#00ace5]">Minibus Collection</span>
           </h2>
           <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
@@ -681,23 +681,30 @@
           </p>
         </div>
 
-        <!-- Frosted Gallery Filter Dock -->
-        <div class="flex flex-col items-start gap-3 sm:items-end">
-          <div class="inline-flex flex-wrap items-center gap-1.5 rounded-full border border-[#ecf2ff] bg-white p-1.5 shadow-sm">
-            <button type="button" data-gallery-filter="all" class="rounded-full border border-[#00ace5] bg-[#00ace5] px-4 py-2 text-xs font-semibold text-white shadow-md shadow-[#00ace5]/25 transition">
+        <!-- Frosted Gallery Filter Dock (Balanced 2x2 Grid on Mobile, Sleek Pill on Desktop) -->
+        <div class="flex w-full flex-col gap-3 sm:w-auto sm:items-end lg:shrink-0">
+          <div class="grid w-full grid-cols-2 gap-1.5 rounded-[20px] border border-[#dce6f7] bg-white p-1.5 shadow-[0_12px_30px_-14px_rgba(15,20,22,0.12)] sm:inline-flex sm:w-auto sm:items-center sm:rounded-full">
+            <button type="button" data-gallery-filter="all" class="flex items-center justify-center whitespace-nowrap rounded-2xl border border-[#00ace5] bg-[#00ace5] px-4 py-2.5 text-xs font-semibold text-white shadow-md shadow-[#00ace5]/25 transition sm:rounded-full sm:py-2">
               All (11)
             </button>
-            <button type="button" data-gallery-filter="minibuses" class="rounded-full border border-transparent bg-transparent px-4 py-2 text-xs font-semibold text-[#1e201e] transition hover:bg-[#eff3fd] hover:text-[#008cbf]">
+            <button type="button" data-gallery-filter="minibuses" class="flex items-center justify-center whitespace-nowrap rounded-2xl border border-transparent bg-transparent px-4 py-2.5 text-xs font-semibold text-[#1e201e] transition hover:bg-[#eff3fd] hover:text-[#008cbf] sm:rounded-full sm:py-2">
               Minibuses (6)
             </button>
-            <button type="button" data-gallery-filter="coaches" class="rounded-full border border-transparent bg-transparent px-4 py-2 text-xs font-semibold text-[#1e201e] transition hover:bg-[#eff3fd] hover:text-[#008cbf]">
+            <button type="button" data-gallery-filter="coaches" class="flex items-center justify-center whitespace-nowrap rounded-2xl border border-transparent bg-transparent px-4 py-2.5 text-xs font-semibold text-[#1e201e] transition hover:bg-[#eff3fd] hover:text-[#008cbf] sm:rounded-full sm:py-2">
               Coaches (3)
             </button>
-            <button type="button" data-gallery-filter="interiors" class="rounded-full border border-transparent bg-transparent px-4 py-2 text-xs font-semibold text-[#1e201e] transition hover:bg-[#eff3fd] hover:text-[#008cbf]">
+            <button type="button" data-gallery-filter="interiors" class="flex items-center justify-center whitespace-nowrap rounded-2xl border border-transparent bg-transparent px-4 py-2.5 text-xs font-semibold text-[#1e201e] transition hover:bg-[#eff3fd] hover:text-[#008cbf] sm:rounded-full sm:py-2">
               Interiors (2)
             </button>
           </div>
-          <button type="button" id="open-gallery-slideshow" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#008cbf] transition hover:text-[#00ace5]">
+          <button
+            type="button"
+            id="open-gallery-slideshow"
+            class="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#dce6f7] bg-white px-5 py-2.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#131a1b] shadow-sm transition hover:border-[#00ace5] hover:bg-[#131a1b] hover:text-white sm:w-auto"
+          >
+            <svg class="h-3.5 w-3.5 text-[#00ace5]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
+            </svg>
             <span>Launch Fullscreen Slideshow</span>
             <span aria-hidden="true">&rarr;</span>
           </button>
@@ -897,21 +904,43 @@
         </button>
       </div>
 
-      <!-- Bottom Showroom Bar -->
-      <div class="reveal mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#ecf2ff] bg-white px-6 py-4 shadow-sm sm:flex-row sm:items-center">
-        <div class="flex flex-wrap items-center gap-3 text-xs text-slate-600">
-          <span class="inline-flex items-center gap-1.5 rounded-full bg-[#ebf4f6] px-3 py-1 font-bold text-[#008cbf]">
-            ★ 2024–2026 Mercedes-Benz &amp; Touring Fleet
-          </span>
-          <span>Click any photograph for high-resolution gallery view &amp; instant vehicle reservation.</span>
-        </div>
-        <div class="flex items-center gap-3">
-          <a href="fleet.html" class="rounded-full border border-[#ecf2ff] bg-[#f8faff] px-4 py-2 text-xs font-bold text-[#1e201e] transition hover:border-[#00ace5] hover:text-[#00ace5]">
-            Compare Specs
-          </a>
-          <button type="button" data-open-booking="Mercedes-Benz Sprinter VIP Executive" class="btn-shine rounded-full bg-[#00ace5] px-5 py-2 text-xs font-bold text-white shadow-md shadow-[#00ace5]/20 transition hover:bg-[#009ad2]">
-            Book a Viewing / Quote
-          </button>
+      <!-- Bottom Showroom Bar (Obsidian Luxury Contrast Card) -->
+      <div class="reveal relative mx-auto mt-10 w-full overflow-hidden rounded-[26px] border border-[#00ace5]/35 bg-gradient-to-br from-[#162024] via-[#12191c] to-[#0f1416] p-6 text-white shadow-[0_26px_60px_-20px_rgba(15,20,22,0.45)] sm:p-7 lg:px-9 lg:py-7">
+        <div class="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#00ace5] via-[#38bdf8] to-[#fabc3f]"></div>
+        <div class="pointer-events-none absolute -right-14 -top-14 h-44 w-44 rounded-full bg-[#00ace5]/[0.16] blur-[55px]"></div>
+        <div class="pointer-events-none absolute -bottom-16 -left-12 h-40 w-40 rounded-full bg-[#fabc3f]/[0.10] blur-[55px]"></div>
+
+        <div class="relative flex flex-col items-center justify-between gap-6 text-center lg:flex-row lg:items-center lg:text-left">
+          <div class="flex flex-col items-center lg:items-start">
+            <span class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-[#fabc3f]/35 bg-[#fabc3f]/15 px-3.5 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#fabc3f]">
+              <svg class="h-3 w-3 shrink-0 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+              <span>2024–2026 Mercedes-Benz Fleet</span>
+            </span>
+            <h3 class="font-serif-luxury mt-3 text-2xl font-bold leading-tight text-white sm:text-[26px]">
+              Inspect &amp; Reserve Your <span class="text-[#00ace5]">Luxury Minibus</span>
+            </h3>
+            <p class="mt-1.5 max-w-md text-xs leading-relaxed text-slate-300 sm:text-[13px]">
+              Tap any photo for fullscreen view, or compare 12–33 seat specs and lock in an instant fixed quote.
+            </p>
+          </div>
+
+          <div class="flex w-full shrink-0 flex-col gap-2.5 sm:w-auto sm:flex-row sm:items-center sm:gap-3">
+            <a
+              href="fleet.html"
+              class="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full border border-white/20 bg-white/[0.06] px-5 py-3 text-xs font-bold text-white backdrop-blur-sm transition hover:border-[#00ace5] hover:bg-white/10 hover:text-[#38bdf8] sm:w-auto"
+            >
+              <svg class="h-3.5 w-3.5 text-[#00ace5]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10"/></svg>
+              <span>Compare Specs</span>
+            </a>
+            <button
+              type="button"
+              data-open-booking="Mercedes-Benz Sprinter VIP Executive"
+              class="btn-shine inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#00ace5] px-6 py-3 text-xs font-bold text-white shadow-lg shadow-[#00ace5]/30 transition hover:bg-[#009ad2] sm:w-auto"
+            >
+              <span>Book a Viewing / Quote</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -1041,85 +1070,118 @@
 
   <!-- REVIEWS & SPLIT-SCREEN FAQ SHOWCASE (#f8faff) -->
   <section id="reviews" class="relative overflow-hidden bg-[#f8faff] py-24 lg:py-32">
-    <!-- Subtle ambient light wash -->
-    <div class="pointer-events-none absolute -top-24 right-0 h-96 w-96 rounded-full bg-[#00ace5]/[0.06] blur-[100px]"></div>
+    <!-- Subtle ambient light washes -->
+    <div class="pointer-events-none absolute -top-24 right-0 h-96 w-96 rounded-full bg-[#00ace5]/[0.07] blur-[110px]"></div>
+    <div class="pointer-events-none absolute top-40 -left-24 h-80 w-80 rounded-full bg-[#fabc3f]/[0.07] blur-[100px]"></div>
 
     <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
-      <!-- Client Stories Header + Google Trust Pill -->
-      <div class="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end">
-        <div>
-          <span class="inline-flex items-center gap-2 rounded-full bg-[#ebf4f6] px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-[#008cbf]">
+      <!-- Client Stories Header + Google Trust Card -->
+      <div class="reveal flex flex-col justify-between gap-7 lg:flex-row lg:items-end">
+        <div class="max-w-xl">
+          <span class="inline-flex items-center gap-2 rounded-full border border-[#00ace5]/25 bg-white px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#008cbf] shadow-sm">
             <span class="h-1.5 w-1.5 rounded-full bg-[#00ace5]"></span>
             Verified UK Journeys
           </span>
-          <h2 class="font-serif-luxury mt-3 text-4xl font-bold text-[#1e201e] sm:text-5xl">
+          <h2 class="font-serif-luxury mt-4 text-4xl font-bold leading-[1.08] text-[#1e201e] sm:text-5xl">
             Client <span class="text-[#00ace5]">Stories</span>
           </h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Trusted by families, wedding planners, and corporate teams across Yorkshire and the UK for punctual, five-star group travel.
+          </p>
         </div>
 
         <a
           href="https://g.co/kgs/SuWjxVs"
           target="_blank"
           rel="noopener"
-          class="group inline-flex items-center gap-4 self-start rounded-2xl border border-[#ecf2ff] bg-white px-5 py-3 shadow-sm transition hover:border-[#00ace5]/45 hover:shadow-md"
+          class="group inline-flex items-center gap-5 self-start rounded-[22px] border border-[#dce6f7] bg-white p-3.5 pr-6 shadow-[0_14px_34px_-14px_rgba(19,26,27,0.12)] transition duration-300 hover:-translate-y-0.5 hover:border-[#00ace5]/45 hover:shadow-[0_20px_40px_-14px_rgba(0,172,229,0.2)]"
         >
-          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#fabc3f]/15 font-display-tech text-sm font-bold text-[#9a6b00]">
-            4.9
+          <div class="flex h-14 w-14 shrink-0 flex-col items-center justify-center rounded-2xl bg-gradient-to-br from-[#131a1b] to-[#1e272e] text-white shadow-inner">
+            <span class="font-display-tech text-lg font-extrabold leading-none text-[#fabc3f]">4.9</span>
+            <span class="mt-0.5 text-[9px] font-semibold uppercase tracking-wider text-slate-300">/ 5.0</span>
           </div>
           <div>
-            <div class="flex items-center gap-1.5 text-xs font-bold text-[#1e201e]">
-              <span class="text-[#fabc3f]">★★★★★</span>
-              <span>50+ Google Reviews</span>
+            <div class="flex items-center gap-2">
+              <div class="flex items-center gap-0.5 text-[#fabc3f]" aria-label="5 out of 5 stars">
+                <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+              </div>
+              <span class="text-xs font-bold text-[#1e201e]">50+ Google Reviews</span>
             </div>
-            <span class="block text-[11px] font-medium text-[#00ace5] group-hover:underline">Read Verified Feedback &rarr;</span>
+            <span class="mt-0.5 block text-[11px] font-semibold text-[#008cbf] group-hover:text-[#00ace5] transition">Read Verified Feedback &rarr;</span>
           </div>
         </a>
       </div>
 
-      <!-- 3 Editorial Review Cards (White / Obsidian Contrast / White) -->
+      <!-- 3 Redesigned Luxury Editorial Review Cards -->
       <div class="reveal mt-12 grid grid-cols-1 items-stretch gap-7 lg:grid-cols-3">
         <!-- Card 1 -->
-        <article class="luxury-card group relative flex flex-col justify-between overflow-hidden rounded-[26px] border border-[#ecf2ff] bg-white p-8 shadow-[0_16px_44px_-16px_rgba(19,26,27,0.08)]">
-          <div class="pointer-events-none absolute right-6 top-4 font-serif-luxury text-7xl leading-none text-[#00ace5]/12 select-none">“</div>
+        <article class="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-[#e3ebf7] bg-white p-8 shadow-[0_18px_48px_-20px_rgba(15,20,22,0.12)] transition duration-300 hover:-translate-y-1.5 hover:border-[#00ace5]/40 hover:shadow-[0_26px_60px_-20px_rgba(0,172,229,0.18)]">
+          <div class="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#00ace5] to-[#38bdf8] opacity-0 transition duration-300 group-hover:opacity-100"></div>
           <div>
-            <div class="flex items-center justify-between">
-              <span class="inline-flex items-center gap-1 rounded-full bg-[#fabc3f]/15 px-3 py-1 text-xs font-bold text-[#9a6b00]">★★★★★ <span class="ml-1 text-[11px]">5.0</span></span>
+            <div class="flex items-center justify-between gap-3">
+              <div class="inline-flex items-center gap-1 rounded-full bg-[#fabc3f]/15 px-3 py-1.5 text-[11px] font-bold text-[#9a6b00]">
+                <svg class="h-3 w-3 fill-[#fabc3f]" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                <span>5.0 Rating</span>
+              </div>
               <span class="rounded-full bg-[#eff3fd] px-3 py-1 text-[11px] font-semibold text-[#008cbf]">Prom &amp; Group Hire</span>
             </div>
-            <p class="mt-6 text-[15px] leading-relaxed text-slate-600">
+
+            <div class="mt-6 flex h-10 w-10 items-center justify-center rounded-2xl bg-[#eff3fd] text-[#00ace5]">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/></svg>
+            </div>
+
+            <p class="mt-4 text-[15px] leading-relaxed text-slate-600">
               “Really professional service for my son’s prom, the boys loved it—really reasonable price, would definitely use again, very happy with the service provided.”
             </p>
           </div>
-          <div class="mt-8 flex items-center justify-between border-t border-[#ecf2ff] pt-5">
-            <div class="flex items-center gap-3">
-              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#00ace5] to-[#008cbf] text-xs font-bold text-white shadow-md shadow-[#00ace5]/25">
+
+          <div class="mt-8 flex items-center justify-between border-t border-[#ebf1fb] pt-5">
+            <div class="flex items-center gap-3.5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#00ace5] to-[#007da8] text-xs font-bold text-white ring-4 ring-[#eff3fd]">
                 AP
               </div>
               <div>
                 <p class="text-sm font-bold text-[#1e201e]">Alison Parkinson</p>
-                <p class="text-xs text-slate-400">Verified UK Client</p>
+                <p class="text-xs text-slate-500">Verified Google Review · UK</p>
               </div>
             </div>
-            <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald-50 text-emerald-600 text-xs font-bold" title="Verified Review">✓</span>
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-emerald-50 text-emerald-600" title="Verified Review">
+              <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </span>
           </div>
         </article>
 
-        <!-- Card 2 (Featured Obsidian Contrast Card) -->
-        <article class="luxury-card group relative flex flex-col justify-between overflow-hidden rounded-[26px] border border-[#00ace5]/40 bg-[#131a1b] p-8 text-white shadow-[0_28px_60px_-15px_rgba(19,26,27,0.35)]">
+        <!-- Card 2 (Featured Obsidian Spotlight Card) -->
+        <article class="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-[#00ace5]/45 bg-gradient-to-b from-[#162024] via-[#12191c] to-[#0f1416] p-8 text-white shadow-[0_32px_70px_-20px_rgba(15,20,22,0.5)] transition duration-300 hover:-translate-y-1.5 hover:border-[#00ace5]/75 lg:-my-2 lg:py-10">
           <div class="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#00ace5] via-[#38bdf8] to-[#fabc3f]"></div>
-          <div class="pointer-events-none absolute right-6 top-4 font-serif-luxury text-7xl leading-none text-[#00ace5]/20 select-none">“</div>
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="inline-flex items-center gap-1 rounded-full bg-[#fabc3f]/20 px-3 py-1 text-xs font-bold text-[#fabc3f]">★★★★★ <span class="ml-1 text-[11px]">5.0</span></span>
-              <span class="rounded-full border border-[#00ace5]/35 bg-[#00ace5]/15 px-3 py-1 text-[11px] font-semibold text-[#00ace5]">Wedding Transport</span>
+          <div class="pointer-events-none absolute -right-12 -top-12 h-44 w-44 rounded-full bg-[#00ace5]/[0.16] blur-[55px]"></div>
+          <div class="pointer-events-none absolute -bottom-16 -left-10 h-40 w-40 rounded-full bg-[#fabc3f]/[0.10] blur-[55px]"></div>
+
+          <div class="relative">
+            <div class="flex items-center justify-between gap-3">
+              <div class="inline-flex items-center gap-1 rounded-full bg-[#fabc3f]/20 px-3 py-1.5 text-[11px] font-bold text-[#fabc3f]">
+                <svg class="h-3 w-3 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                <span>5.0 Featured</span>
+              </div>
+              <span class="rounded-full border border-[#00ace5]/40 bg-[#00ace5]/15 px-3 py-1 text-[11px] font-semibold text-[#5fd3f9]">Wedding Transport</span>
             </div>
-            <p class="font-serif-luxury mt-6 text-xl italic leading-relaxed text-slate-100">
+
+            <div class="mt-6 flex h-10 w-10 items-center justify-center rounded-2xl border border-[#00ace5]/30 bg-[#00ace5]/15 text-[#00ace5]">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/></svg>
+            </div>
+
+            <p class="font-serif-luxury mt-4 text-[19px] leading-relaxed text-slate-100">
               “Amazing service and the driver was so polite and lovely. You made my future daughter-in-law very happy—thank you so much for making the day effortless.”
             </p>
           </div>
-          <div class="mt-8 flex items-center justify-between border-t border-white/10 pt-5">
-            <div class="flex items-center gap-3">
-              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#fabc3f] to-[#d5ad4d] text-xs font-bold text-[#131a1b] shadow-md">
+
+          <div class="relative mt-8 flex items-center justify-between border-t border-white/10 pt-5">
+            <div class="flex items-center gap-3.5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#fabc3f] to-[#d99a1f] text-xs font-bold text-[#131a1b] ring-4 ring-white/10">
                 BB
               </div>
               <div>
@@ -1127,35 +1189,65 @@
                 <p class="text-xs text-slate-400">Bridal &amp; Guest Shuttle</p>
               </div>
             </div>
-            <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#00ace5]/20 text-[#00ace5] text-xs font-bold" title="Verified Review">✓</span>
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#00ace5]/20 text-[#38bdf8]" title="Verified Review">
+              <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </span>
           </div>
         </article>
 
         <!-- Card 3 -->
-        <article class="luxury-card group relative flex flex-col justify-between overflow-hidden rounded-[26px] border border-[#ecf2ff] bg-white p-8 shadow-[0_16px_44px_-16px_rgba(19,26,27,0.08)]">
-          <div class="pointer-events-none absolute right-6 top-4 font-serif-luxury text-7xl leading-none text-[#00ace5]/12 select-none">“</div>
+        <article class="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-[#e3ebf7] bg-white p-8 shadow-[0_18px_48px_-20px_rgba(15,20,22,0.12)] transition duration-300 hover:-translate-y-1.5 hover:border-[#00ace5]/40 hover:shadow-[0_26px_60px_-20px_rgba(0,172,229,0.18)]">
+          <div class="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#00ace5] to-[#38bdf8] opacity-0 transition duration-300 group-hover:opacity-100"></div>
           <div>
-            <div class="flex items-center justify-between">
-              <span class="inline-flex items-center gap-1 rounded-full bg-[#fabc3f]/15 px-3 py-1 text-xs font-bold text-[#9a6b00]">★★★★★ <span class="ml-1 text-[11px]">5.0</span></span>
+            <div class="flex items-center justify-between gap-3">
+              <div class="inline-flex items-center gap-1 rounded-full bg-[#fabc3f]/15 px-3 py-1.5 text-[11px] font-bold text-[#9a6b00]">
+                <svg class="h-3 w-3 fill-[#fabc3f]" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.176 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                <span>5.0 Rating</span>
+              </div>
               <span class="rounded-full bg-[#eff3fd] px-3 py-1 text-[11px] font-semibold text-[#008cbf]">Executive Travel</span>
             </div>
-            <p class="mt-6 text-[15px] leading-relaxed text-slate-600">
+
+            <div class="mt-6 flex h-10 w-10 items-center justify-center rounded-2xl bg-[#eff3fd] text-[#00ace5]">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/></svg>
+            </div>
+
+            <p class="mt-4 text-[15px] leading-relaxed text-slate-600">
               “Exceptional service! The vehicle was in pristine condition and booking was a breeze. Our entire group arrived refreshed and right on schedule.”
             </p>
           </div>
-          <div class="mt-8 flex items-center justify-between border-t border-[#ecf2ff] pt-5">
-            <div class="flex items-center gap-3">
-              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#192026] to-[#00ace5] text-xs font-bold text-white shadow-md">
+
+          <div class="mt-8 flex items-center justify-between border-t border-[#ebf1fb] pt-5">
+            <div class="flex items-center gap-3.5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#192026] to-[#00ace5] text-xs font-bold text-white ring-4 ring-[#eff3fd]">
                 SJ
               </div>
               <div>
                 <p class="text-sm font-bold text-[#1e201e]">Sarah Johnson</p>
-                <p class="text-xs text-slate-400">Corporate Client</p>
+                <p class="text-xs text-slate-500">Corporate Client · Yorkshire</p>
               </div>
             </div>
-            <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald-50 text-emerald-600 text-xs font-bold" title="Verified Review">✓</span>
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-emerald-50 text-emerald-600" title="Verified Review">
+              <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </span>
           </div>
         </article>
+      </div>
+
+      <!-- Trust Strip Under Reviews -->
+      <div class="reveal mt-10 flex flex-col items-center justify-between gap-4 rounded-[22px] border border-[#e3ebf7] bg-white px-6 py-4 shadow-sm sm:flex-row">
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-semibold text-slate-600 sm:justify-start">
+          <span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-[#00ace5]"></span>20+ Years Chauffeur Heritage</span>
+          <span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-[#fabc3f]"></span>DBS-Checked Drivers</span>
+          <span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>100% On-Time Dispatch Focus</span>
+        </div>
+        <a
+          href="https://g.co/kgs/SuWjxVs"
+          target="_blank"
+          rel="noopener"
+          class="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#eff3fd] px-4 py-2 text-xs font-bold text-[#008cbf] transition hover:bg-[#00ace5] hover:text-white"
+        >
+          See All Google Reviews &rarr;
+        </a>
       </div>
 
       <!-- SPLIT-SCREEN LUXURY FAQ SECTION -->
@@ -1369,7 +1461,7 @@
   <!-- LUXURY EDITORIAL FOOTER -->
   <footer class="relative overflow-hidden bg-[#0f1416] pt-20 pb-10 text-slate-400">
     <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#00ace5]/70 to-transparent"></div>
-    <div class="pointer-events-none absolute -top-32 left-1/2 h-64 w-[36rem] -translate-x-1/2 rounded-full bg-[#00ace5]/10 blur-[110px]"></div>
+    <div class="pointer-events-none absolute -top-32 left-1/2 h-64 w-full max-w-[36rem] -translate-x-1/2 rounded-full bg-[#00ace5]/10 blur-[110px]"></div>
 
     <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
       <div class="reveal mb-16 flex flex-col justify-between gap-6 rounded-[26px] border border-white/10 bg-gradient-to-r from-[#192026] via-[#131a1b] to-[#192026] p-7 shadow-2xl sm:p-9 lg:flex-row lg:items-center">

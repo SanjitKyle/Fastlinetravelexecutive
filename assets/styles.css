@@ -477,3 +477,102 @@ input[type="range"].cyan-slider::-moz-range-thumb {
     transition: none !important;
   }
 }
+
+/* =====================================================================
+   GLOBAL MOBILE RESPONSIVENESS POLISH (320px - 767px)
+   ===================================================================== */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+.font-serif-luxury {
+  overflow-wrap: break-word;
+}
+
+/* Keep modals & slide-out drawers scrollable on short mobile screens */
+.modal-panel {
+  max-height: 92vh;
+  max-height: 92dvh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 639px) {
+  /* Prevent iOS Safari zoom-on-focus for form controls */
+  input[type="text"],
+  input[type="tel"],
+  input[type="email"],
+  input[type="number"],
+  input[type="date"],
+  input[type="time"],
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  /* Keep toast notification neatly within mobile viewport */
+  #toast-banner {
+    left: 1rem !important;
+    right: 1rem !important;
+    top: 5.25rem !important;
+    max-width: calc(100vw - 2rem);
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* Comfortable mobile spacing on review, glass, and footer CTA cards */
+  #reviews article {
+    padding: 1.5rem !important;
+    border-radius: 22px !important;
+  }
+
+  .glass-panel {
+    padding: 1.25rem !important;
+    border-radius: 22px !important;
+  }
+
+  /* Ensure mobile drawer fits cleanly on narrow phones */
+  #mobile-drawer .modal-panel {
+    width: min(20rem, 90vw);
+    height: 100%;
+    max-height: 100dvh;
+    padding: 1.25rem;
+  }
+
+  /* Prevent very long email addresses or URLs from overflowing cards */
+  footer a,
+  footer p,
+  footer li {
+    overflow-wrap: anywhere;
+  }
+
+  /* Slightly tighten word-reveal line clipping for mobile wrapping */
+  .word-mask {
+    padding-bottom: 0.1em;
+    margin-bottom: -0.1em;
+  }
+}
+
+@media (max-width: 380px) {
+  #main-header .h-20 {
+    height: 4.5rem;
+  }
+
+  #main-header .tracking-wider {
+    font-size: 0.9rem;
+  }
+
+  #main-header .tracking-\[0\.24em\] {
+    font-size: 8.5px;
+    letter-spacing: 0.16em;
+  }
+}
