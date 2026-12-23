@@ -1386,8 +1386,50 @@ document.addEventListener('DOMContentLoaded', () => {
   // Multi-Step Booking Modal Helper
   let currentBookingStep = 1;
 
+  const VEHICLE_LIMITS = {
+    '8-Seat Executive Sprinter Minibus': { maxPax: 8, maxBags: 10 },
+    '12-Seat Jet-Class FBO Minibus': { maxPax: 12, maxBags: 15 },
+    '14-Seat Titanium Executive Minibus': { maxPax: 14, maxBags: 18 },
+    'Mercedes-Benz Sprinter VIP Executive': { maxPax: 16, maxBags: 20 },
+    '24-Seat Executive Luxury Mini-Coach': { maxPax: 24, maxBags: 28 },
+    '28-Seat Dual-Tone Luxury Touring Bus': { maxPax: 28, maxBags: 32 },
+    '33-Seat Grand Touring Luxury Coach': { maxPax: 33, maxBags: 38 }
+  };
+
+  const applyVehicleLimits = () => {
+    const vehSel = document.getElementById('modal-vehicle');
+    const paxInput = document.getElementById('modal-passengers');
+    const bagInput = document.getElementById('modal-luggage');
+    const paxHint = document.getElementById('modal-pax-max-hint');
+    const bagHint = document.getElementById('modal-bag-max-hint');
+    const lim = VEHICLE_LIMITS[vehSel?.value] || { maxPax: 16, maxBags: 20 };
+
+    if (paxInput) {
+      paxInput.max = String(lim.maxPax);
+      const val = Number(paxInput.value || 1);
+      if (val > lim.maxPax) paxInput.value = String(lim.maxPax);
+      if (val < 1) paxInput.value = '1';
+    }
+    if (bagInput) {
+      bagInput.max = String(lim.maxBags);
+      const val = Number(bagInput.value || 0);
+      if (val > lim.maxBags) bagInput.value = String(lim.maxBags);
+      if (val < 0) bagInput.value = '0';
+    }
+    if (paxHint) paxHint.textContent = `Max ${lim.maxPax}`;
+    if (bagHint) bagHint.textContent = `Max ${lim.maxBags}`;
+  };
+
+  const toggleReturnFields = (tripType) => {
+    const wrap = document.getElementById('return-trip-fields');
+    if (!wrap) return;
+    if (tripType === 'Return Trip') wrap.classList.remove('hidden');
+    else wrap.classList.add('hidden');
+  };
+
   const setBookingStep = (step) => {
     currentBookingStep = Math.min(3, Math.max(1, step));
+    applyVehicleLimits();
     const stepPanels = bookingForm?.querySelectorAll('[data-booking-step]') || [];
     const indicators = document.querySelectorAll('[data-step-indicator]');
     const progressFill = document.getElementById('booking-progress-fill');
@@ -1417,18 +1459,33 @@ document.addEventListener('DOMContentLoaded', () => {
       const pax = document.getElementById('modal-passengers')?.value || '16';
       const bags = document.getElementById('modal-luggage')?.value || '16';
       const trip = document.getElementById('modal-trip-type')?.value || 'One-Way';
+      const retDate = document.getElementById('modal-return-date')?.value || '';
+      const retTime = document.getElementById('modal-return-time')?.value || '';
+      const retPickup = document.getElementById('modal-return-pickup')?.value?.trim() || '';
 
       const sumVeh = document.getElementById('summary-vehicle');
       const sumRoute = document.getElementById('summary-route');
       const sumMeta = document.getElementById('summary-meta');
       if (sumVeh) sumVeh.textContent = veh;
       if (sumRoute) sumRoute.textContent = dropoff ? `${pickup} → ${dropoff}` : pickup;
-      if (sumMeta) sumMeta.textContent = `${date}${time ? ' at ' + time : ''} · ${pax} pax · ${bags} bags · ${trip}`;
+      let metaText = `${date}${time ? ' at ' + time : ''} · ${pax} pax · ${bags} bags · ${trip}`;
+      if (trip === 'Return Trip' && (retDate || retPickup)) {
+        metaText += ` | Return: ${retDate || 'TBC'}${retTime ? ' ' + retTime : ''}${retPickup ? ' from ' + retPickup : ''}`;
+      }
+      if (sumMeta) sumMeta.textContent = metaText;
     }
 
     const errBox = document.getElementById('booking-step-error');
     if (errBox) errBox.classList.add('hidden');
   };
+
+  document.getElementById('modal-vehicle')?.addEventListener('change', applyVehicleLimits);
+
+  ['modal-passengers', 'modal-luggage'].forEach((id) => {
+    const el = document.getElementById(id);
+    el?.addEventListener('input', applyVehicleLimits);
+    el?.addEventListener('change', applyVehicleLimits);
+  });
 
   const openBookingModal = (prefill = {}) => {
     if (!bookingModal) return;
@@ -1521,6 +1578,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       tripBtn.classList.add('border-[#00ace5]', 'bg-[#00ace5]/20', 'text-white');
       tripBtn.classList.remove('border-white/10', 'bg-white/5', 'text-slate-300');
+      toggleReturnFields(val);
     }
   });
 

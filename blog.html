@@ -343,7 +343,6 @@
                   <option value="12-Seat Jet-Class FBO Minibus">12-Seat Executive Minibus</option>
                   <option value="14-Seat Titanium Executive Minibus">14-Seat Titanium Minibus</option>
                   <option value="Mercedes-Benz Sprinter VIP Executive" selected>16-Seat Executive Minibus</option>
-                  <option value="Mercedes-Benz Sprinter Pearl Edition">16-Seat Pearl White (Wedding)</option>
                   <option value="24-Seat Executive Luxury Mini-Coach">24-Seat Luxury Mini-Coach</option>
                   <option value="28-Seat Dual-Tone Luxury Touring Bus">28-Seat Touring Bus</option>
                   <option value="33-Seat Grand Touring Luxury Coach">33-Seat Grand Touring Coach</option>
@@ -353,12 +352,11 @@
                 <label for="modal-occasion" class="modal-field-label">Occasion / Service</label>
                 <select id="modal-occasion" class="modal-input">
                   <option value="Airport Transfer">Airport Transfer</option>
-                  <option value="Executive Minibus Hire" selected>Executive Minibus Hire</option>
                   <option value="Corporate Roadshow">Corporate / Business Travel</option>
                   <option value="Wedding Guest Shuttle">Wedding Guest Shuttle</option>
                   <option value="Sporting / Concert Event">Sporting / Race Day</option>
                   <option value="Prom / Celebration">Prom / Celebration</option>
-                  <option value="UK Day Tour">UK Day Tour</option>
+                  <option value="Day Tour">Day Tour</option>
                   <option value="Filming / Media Hire">Filming / Media Crew</option>
                 </select>
               </div>
@@ -370,7 +368,7 @@
                 <input id="modal-pickup" type="text" placeholder="e.g. LS28 7QZ or Leeds" class="modal-input" />
               </div>
               <div>
-                <label for="modal-dropoff" class="modal-field-label">Destination / Drop-off</label>
+                <label for="modal-dropoff" class="modal-field-label">Destination / Drop-off / Postcode</label>
                 <input id="modal-dropoff" type="text" placeholder="e.g. Manchester Airport T2" class="modal-input" />
               </div>
             </div>
@@ -397,7 +395,7 @@
 
             <div class="grid grid-cols-2 gap-4">
               <div>
-                <label for="modal-passengers" class="modal-field-label">Passengers</label>
+                <div class="flex items-center justify-between"><label for="modal-passengers" class="modal-field-label">Passengers</label><span id="modal-pax-max-hint" class="mb-1 text-[10px] font-bold text-[#00ace5]">Max 16</span></div>
                 <div class="flex items-center gap-2 rounded-xl border border-white/12 bg-white/5 p-1">
                   <button type="button" data-stepper-target="modal-passengers" data-stepper-delta="-1" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10 text-base font-bold text-white hover:bg-[#00ace5] transition">&minus;</button>
                   <input id="modal-passengers" type="number" min="1" max="50" value="16" class="w-full bg-transparent text-center text-sm font-bold text-white outline-none" />
@@ -405,7 +403,7 @@
                 </div>
               </div>
               <div>
-                <label for="modal-luggage" class="modal-field-label">Suitcases / Bags</label>
+                <div class="flex items-center justify-between"><label for="modal-luggage" class="modal-field-label">Suitcases / Bags</label><span id="modal-bag-max-hint" class="mb-1 text-[10px] font-bold text-[#00ace5]">Max 20</span></div>
                 <div class="flex items-center gap-2 rounded-xl border border-white/12 bg-white/5 p-1">
                   <button type="button" data-stepper-target="modal-luggage" data-stepper-delta="-1" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10 text-base font-bold text-white hover:bg-[#00ace5] transition">&minus;</button>
                   <input id="modal-luggage" type="number" min="0" max="60" value="16" class="w-full bg-transparent text-center text-sm font-bold text-white outline-none" />
@@ -420,6 +418,31 @@
               <div class="grid grid-cols-2 gap-3">
                 <button type="button" data-trip-choice="One-Way" class="rounded-xl border border-[#00ace5] bg-[#00ace5]/20 py-2.5 text-xs font-bold text-white transition">One-Way Transfer</button>
                 <button type="button" data-trip-choice="Return Trip" class="rounded-xl border border-white/10 bg-white/5 py-2.5 text-xs font-bold text-slate-300 transition hover:border-white/25">Return Trip</button>
+              </div>
+            </div>
+
+            <!-- Return Trip Details (shown when Return Trip is selected) -->
+            <div id="return-trip-fields" class="hidden space-y-3 rounded-2xl border border-[#00ace5]/30 bg-[#00ace5]/[0.06] p-4">
+              <span class="block text-[10px] font-bold uppercase tracking-[0.18em] text-[#00ace5]">Return Journey Details</span>
+              <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <div>
+                  <label for="modal-return-date" class="modal-field-label">Return Date</label>
+                  <input id="modal-return-date" type="date" class="modal-input" />
+                </div>
+                <div>
+                  <label for="modal-return-time" class="modal-field-label">Return Time</label>
+                  <input id="modal-return-time" type="time" value="18:00" class="modal-input" />
+                </div>
+              </div>
+              <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <div>
+                  <label for="modal-return-pickup" class="modal-field-label">Return Pickup Location</label>
+                  <input id="modal-return-pickup" type="text" placeholder="Same as drop-off or enter postcode" class="modal-input" />
+                </div>
+                <div>
+                  <label for="modal-return-dropoff" class="modal-field-label">Return Drop-off Location</label>
+                  <input id="modal-return-dropoff" type="text" placeholder="Same as pickup or enter postcode" class="modal-input" />
+                </div>
               </div>
             </div>
 
@@ -481,6 +504,6 @@
       </div>
     </div>
   </div>
-  <script src="assets/app.js?v=20261223-7"></script>
+  <script src="assets/app.js?v=20261223-9"></script>
 </body>
 </html>
