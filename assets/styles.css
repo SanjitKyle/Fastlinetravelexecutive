@@ -175,30 +175,78 @@ input[type="time"] {
 }
 
 /* Glossy Button Shine Sweep */
+/* Modern Sleek Liquid Glass Button Design */
 .btn-shine {
   position: relative;
   overflow: hidden;
-  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.25s ease, box-shadow 0.25s ease;
+  isolation: isolate;
+  background: linear-gradient(
+    135deg,
+    #0ab8ee 0%,
+    #00a2d9 52%,
+    #0089be 100%
+  ) !important;
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    inset 0 -1px 0 rgba(0, 68, 102, 0.18),
+    0 6px 16px -6px rgba(0, 140, 194, 0.45) !important;
+  color: #ffffff !important;
+  text-shadow: none;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s ease,
+    border-color 0.22s ease,
+    filter 0.22s ease;
 }
-.btn-shine:hover {
-  transform: translateY(-2px);
-}
-.btn-shine:active {
-  transform: translateY(0) scale(0.98);
-}
+
+/* Smooth diagonal glass sheen sweep on hover */
 .btn-shine::after {
   content: '';
   position: absolute;
-  top: -50%;
-  left: -80%;
-  width: 55%;
-  height: 200%;
-  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  top: -60%;
+  left: -90%;
+  width: 45%;
+  height: 220%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.38) 50%,
+    transparent 100%
+  );
   transform: skewX(-22deg);
+  pointer-events: none;
+  z-index: 1;
   transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
+
+.btn-shine > * {
+  position: relative;
+  z-index: 2;
+}
+
+.btn-shine:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.48) !important;
+  filter: brightness(1.04);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -1px 0 rgba(0, 68, 102, 0.15),
+    0 10px 22px -6px rgba(0, 140, 194, 0.52) !important;
+}
+
 .btn-shine:hover::after {
-  left: 140%;
+  left: 145%;
+}
+
+.btn-shine:active {
+  transform: translateY(0) scale(0.985);
+  filter: brightness(0.98);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 62, 96, 0.2),
+    0 3px 10px -4px rgba(0, 140, 194, 0.35) !important;
 }
 
 /* Animated Navbar Underline */
@@ -502,8 +550,37 @@ iframe {
 .modal-panel {
   max-height: 92vh;
   max-height: 92dvh;
-  overflow-y: auto;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
   -webkit-overflow-scrolling: touch;
+}
+
+#booking-modal .modal-panel {
+  max-height: 88vh;
+  max-height: 88dvh;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 172, 229, 0.6) rgba(255, 255, 255, 0.05);
+}
+
+#booking-modal .modal-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+#booking-modal .modal-panel::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 9999px;
+}
+
+#booking-modal .modal-panel::-webkit-scrollbar-thumb {
+  background: rgba(0, 172, 229, 0.65);
+  border-radius: 9999px;
+}
+
+#booking-modal .modal-panel::-webkit-scrollbar-thumb:hover {
+  background: #00ace5;
 }
 
 @media (max-width: 639px) {
@@ -633,4 +710,249 @@ iframe {
     font-size: 8.5px;
     letter-spacing: 0.16em;
   }
+}
+
+/* =====================================================================
+   CAPACITY SELECTOR — GLOWING ACTIVE & ANIMATED NEXT-CARD BORDER
+   ===================================================================== */
+@property --cap-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes capBorderSpin {
+  to {
+    --cap-angle: 360deg;
+  }
+}
+
+@keyframes capPulseShadow {
+  0%, 100% {
+    box-shadow: 0 8px 24px -6px rgba(0, 172, 229, 0.35), 0 0 18px rgba(0, 172, 229, 0.18);
+  }
+  50% {
+    box-shadow: 0 12px 32px -4px rgba(0, 172, 229, 0.55), 0 0 28px rgba(250, 188, 63, 0.32);
+  }
+}
+
+@keyframes capNextBadgePulse {
+  0%, 100% {
+    transform: translateY(-50%) translateX(0);
+    opacity: 0.92;
+  }
+  50% {
+    transform: translateY(-50%) translateX(3px);
+    opacity: 1;
+  }
+}
+
+[data-capacity-key] {
+  position: relative;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+[data-capacity-key].cap-active-glow {
+  border-color: #00ace5 !important;
+  box-shadow: none !important;
+  transform: translateY(-2px);
+}
+
+[data-capacity-key].cap-next-glow {
+  border: 2px solid transparent !important;
+  background:
+    linear-gradient(#ffffff, #f8fcff) padding-box,
+    conic-gradient(from var(--cap-angle), #00ace5, #38bdf8, #fabc3f, #00ace5) border-box !important;
+  box-shadow: none !important;
+  animation: capBorderSpin 2.6s linear infinite;
+  z-index: 2;
+}
+
+[data-capacity-key].cap-next-glow::after {
+  content: 'NEXT →';
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  background: linear-gradient(135deg, #00ace5, #008cbf);
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  box-shadow: none !important;
+  pointer-events: none;
+  animation: capNextBadgePulse 1.6s ease-in-out infinite;
+}
+
+@media (max-width: 480px) {
+  [data-capacity-key].cap-next-glow::after {
+    top: 10px;
+    right: 10px;
+    transform: none;
+    font-size: 8px;
+    padding: 3px 6px;
+    animation: none;
+  }
+}
+
+/* =====================================================================
+   GALLERY MOSAIC — CLEAN, EDITORIAL, HIGH-CONTRAST LUXURY LOOK
+   ===================================================================== */
+#gallery-grid > button {
+  border-color: rgba(226, 234, 245, 0.9) !important;
+  box-shadow: 0 12px 30px -16px rgba(15, 20, 22, 0.22) !important;
+}
+
+#gallery-grid > button:hover {
+  border-color: rgba(0, 172, 229, 0.65) !important;
+  box-shadow: 0 22px 44px -16px rgba(0, 172, 229, 0.28) !important;
+}
+
+/* Deeper bottom scrim for razor-sharp text contrast over bright photos */
+#gallery-grid > button > div.pointer-events-none {
+  background: linear-gradient(
+    to top,
+    rgba(6, 11, 14, 0.92) 0%,
+    rgba(6, 11, 14, 0.56) 36%,
+    rgba(6, 11, 14, 0.08) 68%,
+    rgba(6, 11, 14, 0.14) 100%
+  ) !important;
+  opacity: 1 !important;
+}
+
+/* Keep small tiles uncluttered: clean title on resting state, subtitle smoothly on hover */
+#gallery-grid > button .bottom-4 p {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  margin-top: 0;
+  transition: max-height 0.35s ease, opacity 0.3s ease, margin-top 0.3s ease;
+}
+
+#gallery-grid > button:hover .bottom-4 p,
+#gallery-grid > button[data-gallery-idx="0"] .bottom-4 p {
+  max-height: 2.6rem;
+  opacity: 0.9;
+  margin-top: 0.35rem;
+}
+
+/* Hide noisy cyan eyebrow line on compact tiles so the photo breathes */
+#gallery-grid > button:not([data-gallery-idx="0"]) .bottom-4 > div:first-child {
+  display: none;
+}
+
+/* Keep compact tile titles crisp & single/balanced */
+#gallery-grid > button:not([data-gallery-idx="0"]) h3 {
+  font-size: 1.05rem !important;
+  line-height: 1.25 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* Refined subtle expand icon */
+#gallery-grid > button .top-3\.5 > span:last-child {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+#gallery-grid > button:hover .top-3\.5 > span:last-child {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Clean pill styling on gallery top-left badges */
+#gallery-grid > button .top-3\.5 span.rounded-full {
+  letter-spacing: 0.1em;
+  font-size: 9.5px;
+  padding: 0.3rem 0.65rem;
+}
+
+/* =====================================================================
+   3-STEP MULTI-STEP BOOKING MODAL
+   ===================================================================== */
+@keyframes stepSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.booking-step {
+  display: none;
+}
+
+.booking-step.is-active {
+  display: block;
+  animation: stepSlideIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.modal-field-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(203, 213, 225, 0.9);
+  margin-bottom: 0.35rem;
+}
+
+.modal-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.65rem 0.875rem;
+  font-size: 0.875rem;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.modal-input::placeholder {
+  color: rgba(148, 163, 184, 0.75);
+}
+
+.modal-input:focus {
+  border-color: #00ace5;
+  background: rgba(0, 172, 229, 0.08);
+}
+
+.modal-input option {
+  background-color: #131a1b;
+  color: #ffffff;
+}
+
+.step-indicator {
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.step-indicator .step-num {
+  position: relative;
+  z-index: 2;
+  background-color: #131a1b;
+}
+
+.step-indicator.is-active .step-num {
+  background: #00ace5;
+  color: #ffffff;
+  border-color: #00ace5;
+}
+
+.step-indicator.is-active .step-label {
+  color: #ffffff;
+}
+
+.step-indicator.is-done .step-num {
+  background: #102f28;
+  color: #34d399;
+  border-color: #34d399;
+}
+
+.step-indicator.is-done .step-label {
+  color: #34d399;
 }

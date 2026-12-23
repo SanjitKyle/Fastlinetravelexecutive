@@ -300,51 +300,119 @@ const CAPACITY_CONFIGS = {
 };
 
 const CABIN_SHOWCASE = {
-  minibus: {
-    image: 'public/images/minibus-interior.jpg',
+  seat8: {
+    image: 'public/images/fleet-minibus-titanium.jpg',
+    tag: '8-Seater',
+    specLabel: '8-Seater Specification',
+    seatsHtml: '8 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
+    seatsDesc: 'Executive Leather Minibus',
+    bags: '8 Bags',
+    bagsDesc: 'Large Suitcases',
+    cta: 'Book 8-Seater →',
+    vehicleName: '8-Seat Executive Sprinter Minibus',
+    title: '8-Seater Executive Minibus',
+    description:
+      'Compact, comfortable luxury minibus for small families, VIP airport pickups, and business teams who want door-to-door convenience.',
+    cards: [
+      { label: '01 · Best Used For', title: 'Airport, Family & Business Trips', text: 'Ideal for small family holidays, VIP airport pickups, hotel transfers, and executive city meetings.' },
+      { label: '02 · What You Get', title: 'Leather Seats, A/C & Wi-Fi', text: 'Reclining leather seats, 3-point seatbelts, climate control, USB charging, and a uniformed driver.' },
+      { label: '03 · Luggage Space', title: '8 Large Suitcases + Hand Bags', text: 'Rear luggage boot fits 8 full-size suitcases plus cabin backpacks or a folded pushchair.' }
+    ]
+  },
+  seat12: {
+    image: 'public/images/fleet-minibus-blue.jpg',
+    tag: '12-Seater',
+    specLabel: '12-Seater Specification',
+    seatsHtml: '12 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
+    seatsDesc: 'High-Roof Executive Minibus',
+    bags: '12 Bags',
+    bagsDesc: 'Large Suitcases',
+    cta: 'Book 12-Seater →',
+    vehicleName: '12-Seat Jet-Class FBO Minibus',
+    title: '12-Seater Executive Minibus',
+    description:
+      'Spacious high-roof minibus perfect for medium-sized groups, private airport transfers, golf days, and corporate team visits.',
+    cards: [
+      { label: '01 · Best Used For', title: 'Private Airports & Team Travel', text: 'Great for corporate delegations, private FBO pickups, golf outings, and weekend group getaways.' },
+      { label: '02 · What You Get', title: 'High-Roof Space & Power', text: 'Stand-up aisle, reclining leather seats, air conditioning, privacy glass, free Wi-Fi & USB ports.' },
+      { label: '03 · Luggage Space', title: '12 Suitcases + Golf Bags', text: 'Generous rear hold handles 12 large suitcases comfortably alongside sports gear or hand luggage.' }
+    ]
+  },
+  seat16: {
+    image: 'public/images/fleet-minibus-white.jpg',
     tag: '16-Seater',
-    specLabel: 'Minibus Specification',
+    specLabel: '16-Seater Specification',
     seatsHtml: '16 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
-    seatsDesc: 'Reclining Leather Passenger Seats',
+    seatsDesc: 'Most Popular UK Minibus',
     bags: '16 Bags',
     bagsDesc: 'Large Suitcases',
-    cta: 'Book 16-Seat Minibus →',
-    title: 'First-Class Comfort on Every UK Journey',
+    cta: 'Book 16-Seater →',
+    vehicleName: 'Mercedes-Benz Sprinter VIP Executive',
+    title: '16-Seater Executive Minibus',
     description:
-      'Spacious, air-conditioned Mercedes-Benz Sprinter minibuses designed for airport transfers, corporate travel, weddings, and group trips across the UK.',
-    highlights: [
-      'Extra-legroom padded leather seats with armrests and 3-point seatbelts',
-      'Full air conditioning, folding tables & USB/240V sockets at every row',
-      'Dedicated rear boot for 16 suitcases, free Wi-Fi & chilled bottled water',
-      'Tinted privacy windows and smooth long-distance suspension'
-    ],
-    hotspot: {
-      title: 'Click any minibus feature to inspect',
-      detail: 'Reclining leather seats, air conditioning, USB charging, luggage bay & free Wi-Fi.'
-    }
+      'Our most popular UK group minibus—balancing executive comfort, full standing height, and generous luggage room for 16 passengers.',
+    cards: [
+      { label: '01 · Best Used For', title: 'Weddings, Proms & Airports', text: 'First choice for wedding bridal parties, school proms, race days, and large family airport runs.' },
+      { label: '02 · What You Get', title: 'Full Comfort Onboard', text: '16 reclining leather seats, dual-zone A/C, privacy glass, chilled water, Wi-Fi & USB at every row.' },
+      { label: '03 · Luggage Space', title: '16 Full-Size Suitcases', text: 'Deep rear luggage bay easily carries 16 holiday suitcases plus overhead hand bags.' }
+    ]
   },
-  boardroom: {
-    image: 'public/images/fleet-coach-28seat.jpg',
-    tag: '24–33 Seater',
-    specLabel: 'Mini-Coach Specification',
-    seatsHtml: '24–33 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
-    seatsDesc: 'Executive Touring Coach Seating',
-    bags: '30+ Bags',
+  seat24: {
+    image: 'public/images/fleet-minicoach.jpg',
+    tag: '24-Seater',
+    specLabel: '24-Seater Specification',
+    seatsHtml: '24 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
+    seatsDesc: 'Executive Luxury Mini-Coach',
+    bags: '24+ Bags',
     bagsDesc: 'Underfloor Hold',
-    cta: 'Book Mini-Coach →',
-    title: 'Spacious Touring Mini-Coaches',
+    cta: 'Book 24-Seater →',
+    vehicleName: '24-Seat Executive Luxury Mini-Coach',
+    title: '24-Seater Luxury Mini-Coach',
     description:
-      'Ideal for larger airport groups, wedding guests, corporate events, and UK day tours—with comfortable reclining seats, air conditioning, and deep luggage lockers.',
-    highlights: [
-      '24, 28 & 33 reclining leather passenger seats with 3-point belts',
-      'Full climate control, overhead reading lights & USB charging',
-      'Large underfloor luggage compartment for suitcases & golf bags',
-      'Experienced licensed coach driver for UK & airport journeys'
-    ],
-    hotspot: {
-      title: '24–33 Seat Executive Mini-Coach',
-      detail: 'Spacious group seating, full air conditioning, and extra-large luggage lockers.'
-    }
+      'Built for larger groups travelling together across the UK without splitting into two vehicles—ideal for corporate events, weddings & tours.',
+    cards: [
+      { label: '01 · Best Used For', title: 'Corporate Events & Guest Shuttles', text: 'Perfect for conference delegates, wedding guest hotel shuttles, school trips & stadium away days.' },
+      { label: '02 · What You Get', title: 'Panoramic Coach Comfort', text: '24 plush reclining seats, wide tinted windows, full climate control, PA mic & USB charging.' },
+      { label: '03 · Luggage Space', title: '24+ Suitcases Underfloor', text: 'Dedicated underfloor luggage lockers keep the cabin spacious while holding everyone’s bags.' }
+    ]
+  },
+  seat28: {
+    image: 'public/images/fleet-coach-28seat.jpg',
+    tag: '28-Seater',
+    specLabel: '28-Seater Specification',
+    seatsHtml: '28 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
+    seatsDesc: 'Dual-Tone Luxury Touring Bus',
+    bags: '28–30 Bags',
+    bagsDesc: 'Underfloor Hold',
+    cta: 'Book 28-Seater →',
+    vehicleName: '28-Seat Dual-Tone Luxury Touring Bus',
+    title: '28-Seater Luxury Touring Bus',
+    description:
+      'Smart, high-capacity executive bus tailored for long-distance UK tours, sporting hospitality, London trips, and large wedding guest lists.',
+    cards: [
+      { label: '01 · Best Used For', title: 'UK Tours, Galas & Race Days', text: 'Ideal for Royal Ascot, York Races, London corporate trips, multi-day tours & big weddings.' },
+      { label: '02 · What You Get', title: 'Long-Distance Touring Spec', text: '28 ergonomic reclining seats, overhead reading lights, A/C, privacy glazing & experienced driver.' },
+      { label: '03 · Luggage Space', title: 'Up to 30 Large Suitcases', text: 'Extra-deep side & rear lockers fit up to 30 suitcases, event kits, or race-day hampers.' }
+    ]
+  },
+  seat33: {
+    image: 'public/images/fleet-coach-33seat.jpg',
+    tag: '33-Seater',
+    specLabel: '33-Seater Specification',
+    seatsHtml: '33 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
+    seatsDesc: 'Grand Touring Luxury Coach',
+    bags: '33–36 Bags',
+    bagsDesc: 'Underfloor Hold',
+    cta: 'Book 33-Seater →',
+    vehicleName: '33-Seat Grand Touring Luxury Coach',
+    title: '33-Seater Grand Touring Coach',
+    description:
+      'Our flagship full-size executive coach for large delegations, sports clubs, university groups, and nationwide airport & tour transfers.',
+    cards: [
+      { label: '01 · Best Used For', title: 'Large Groups, Clubs & Conferences', text: 'Best for Wembley/stadium fans, large corporate teams, university trips & international tour groups.' },
+      { label: '02 · What You Get', title: 'Flagship Coach Amenities', text: '33 reclining executive seats, dual-zone climate control, PA system, USB power & overhead racks.' },
+      { label: '03 · Luggage Space', title: '36+ Cases & Overhead Racks', text: 'Massive underfloor luggage bay plus interior overhead racks for backpacks, coats & hand luggage.' }
+    ]
   }
 };
 
@@ -875,25 +943,47 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 120);
   };
 
-  capBtns.forEach((btn) => {
+  const updateCapacityStates = (activeIdx) => {
+    const arr = Array.from(capBtns);
+    if (!arr.length) return;
+    const nextIdx = (activeIdx + 1) % arr.length;
+
+    arr.forEach((b, idx) => {
+      b.classList.remove(
+        'bg-[#192026]', 'text-white', 'border-[#00ace5]', 'shadow-lg',
+        'cap-active-glow', 'cap-next-glow'
+      );
+      b.classList.add('bg-white', 'text-[#1e201e]', 'border-[#ecf2ff]');
+      const topSpan = b.querySelector('span:first-child');
+      if (topSpan) {
+        topSpan.classList.remove('text-[#00ace5]');
+        topSpan.classList.add('text-slate-400');
+      }
+
+      if (idx === activeIdx) {
+        b.classList.add('bg-[#192026]', 'text-white', 'border-[#00ace5]', 'shadow-lg', 'cap-active-glow');
+        b.classList.remove('bg-white', 'text-[#1e201e]', 'border-[#ecf2ff]');
+        if (topSpan) {
+          topSpan.classList.add('text-[#00ace5]');
+          topSpan.classList.remove('text-slate-400');
+        }
+      } else if (idx === nextIdx) {
+        b.classList.add('cap-next-glow');
+      }
+    });
+  };
+
+  // Highlight initial active capacity & animate the next one on load
+  const initialCapIdx = Math.max(
+    0,
+    Array.from(capBtns).findIndex((b) => b.classList.contains('bg-[#192026]'))
+  );
+  updateCapacityStates(initialCapIdx);
+
+  capBtns.forEach((btn, idx) => {
     btn.addEventListener('click', () => {
       const key = btn.getAttribute('data-capacity-key');
-      capBtns.forEach((b) => {
-        b.classList.remove('bg-[#192026]', 'text-white', 'border-[#00ace5]', 'shadow-lg');
-        b.classList.add('bg-white', 'text-[#1e201e]', 'border-[#ecf2ff]');
-        const topSpan = b.querySelector('span:first-child');
-        if (topSpan) {
-          topSpan.classList.remove('text-[#00ace5]');
-          topSpan.classList.add('text-slate-400');
-        }
-      });
-      btn.classList.add('bg-[#192026]', 'text-white', 'border-[#00ace5]', 'shadow-lg');
-      btn.classList.remove('bg-white', 'text-[#1e201e]', 'border-[#ecf2ff]');
-      const activeSpan = btn.querySelector('span:first-child');
-      if (activeSpan) {
-        activeSpan.classList.add('text-[#00ace5]');
-        activeSpan.classList.remove('text-slate-400');
-      }
+      updateCapacityStates(idx);
       renderCapacity(key);
     });
   });
@@ -957,17 +1047,15 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   bindFeatureRows();
 
-  const renderConsoleRows = (highlights) => {
-    if (!cabinList) return;
-    const labels = ['01 · Seating', '02 · Comfort & Power', '03 · Luggage & Onboard'];
-    const titles = ['Reclining Leather Seats', 'Climate Control & Charging', 'Luggage Boot & Free Wi-Fi'];
-    cabinList.innerHTML = highlights.slice(0, 3)
+  const renderConsoleRows = (cards) => {
+    if (!cabinList || !Array.isArray(cards)) return;
+    cabinList.innerHTML = cards.slice(0, 3)
       .map(
-        (item, i) => `
+        (card, i) => `
       <button type="button" data-cabin-feature="${i}" class="w-full flex-1 rounded-2xl border ${i === 0 ? 'border-[#00ace5]/45 bg-[#00ace5]/12' : 'border-white/10 bg-[#161d21]/90 hover:border-white/25'} p-4 text-left transition">
-        <span class="text-[10px] font-bold uppercase tracking-widest ${i === 0 ? 'text-[#00ace5]' : 'text-slate-400'}">${labels[i] || '0' + (i + 1)}</span>
-        <p class="mt-1 text-xs font-bold text-white">${titles[i] || 'Cabin Feature'}</p>
-        <p class="mt-1 text-[11px] leading-relaxed ${i === 0 ? 'text-slate-300' : 'text-slate-400'}">${item}</p>
+        <span class="text-[10px] font-bold uppercase tracking-widest ${i === 0 ? 'text-[#00ace5]' : 'text-slate-400'}">${card.label}</span>
+        <p class="mt-1 text-xs font-bold text-white">${card.title}</p>
+        <p class="mt-1 text-[11px] leading-relaxed ${i === 0 ? 'text-slate-300' : 'text-slate-400'}">${card.text}</p>
       </button>`
       )
       .join('');
@@ -1018,8 +1106,11 @@ document.addEventListener('DOMContentLoaded', () => {
         if (specSeatsDescEl && data.seatsDesc) specSeatsDescEl.textContent = data.seatsDesc;
         if (specBagsEl && data.bags) specBagsEl.textContent = data.bags;
         if (specBagsDescEl && data.bagsDesc) specBagsDescEl.textContent = data.bagsDesc;
-        if (bookBtnEl && data.cta) bookBtnEl.textContent = data.cta;
-        renderConsoleRows(data.highlights);
+        if (bookBtnEl && data.cta) {
+          bookBtnEl.textContent = data.cta;
+          if (data.vehicleName) bookBtnEl.setAttribute('data-open-booking', data.vehicleName);
+        }
+        renderConsoleRows(data.cards);
         cabinImg.style.opacity = '1';
       }, 150);
     });
@@ -1292,11 +1383,59 @@ document.addEventListener('DOMContentLoaded', () => {
     openModal(specModal);
   };
 
+  // Multi-Step Booking Modal Helper
+  let currentBookingStep = 1;
+
+  const setBookingStep = (step) => {
+    currentBookingStep = Math.min(3, Math.max(1, step));
+    const stepPanels = bookingForm?.querySelectorAll('[data-booking-step]') || [];
+    const indicators = document.querySelectorAll('[data-step-indicator]');
+    const progressFill = document.getElementById('booking-progress-fill');
+
+    stepPanels.forEach((panel) => {
+      const s = Number(panel.getAttribute('data-booking-step'));
+      panel.classList.toggle('is-active', s === currentBookingStep);
+    });
+
+    indicators.forEach((ind) => {
+      const s = Number(ind.getAttribute('data-step-indicator'));
+      ind.classList.remove('is-active', 'is-done');
+      if (s === currentBookingStep) ind.classList.add('is-active');
+      else if (s < currentBookingStep) ind.classList.add('is-done');
+    });
+
+    if (progressFill) {
+      progressFill.style.width = `${((currentBookingStep - 1) / 2) * 100}%`;
+    }
+
+    if (currentBookingStep === 3) {
+      const veh = document.getElementById('modal-vehicle')?.value || 'Executive Minibus';
+      const pickup = document.getElementById('modal-pickup')?.value?.trim() || 'To be confirmed';
+      const dropoff = document.getElementById('modal-dropoff')?.value?.trim() || '';
+      const date = document.getElementById('modal-date')?.value || 'Flexible date';
+      const time = document.getElementById('modal-time')?.value || '';
+      const pax = document.getElementById('modal-passengers')?.value || '16';
+      const bags = document.getElementById('modal-luggage')?.value || '16';
+      const trip = document.getElementById('modal-trip-type')?.value || 'One-Way';
+
+      const sumVeh = document.getElementById('summary-vehicle');
+      const sumRoute = document.getElementById('summary-route');
+      const sumMeta = document.getElementById('summary-meta');
+      if (sumVeh) sumVeh.textContent = veh;
+      if (sumRoute) sumRoute.textContent = dropoff ? `${pickup} → ${dropoff}` : pickup;
+      if (sumMeta) sumMeta.textContent = `${date}${time ? ' at ' + time : ''} · ${pax} pax · ${bags} bags · ${trip}`;
+    }
+
+    const errBox = document.getElementById('booking-step-error');
+    if (errBox) errBox.classList.add('hidden');
+  };
+
   const openBookingModal = (prefill = {}) => {
     if (!bookingModal) return;
     closeModal(compareModal);
     bookingForm?.classList.remove('hidden');
     bookingSuccess?.classList.add('hidden');
+    document.getElementById('booking-stepper')?.classList.remove('hidden');
 
     const nameInput = document.getElementById('modal-name');
     const phoneInput = bookingForm?.querySelector('input[type="tel"]');
@@ -1309,8 +1448,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (nameInput && prefill.name) nameInput.value = prefill.name;
     if (phoneInput && prefill.phone) phoneInput.value = prefill.phone;
-    if (vehicleInput && prefill.vehicle) vehicleInput.value = prefill.vehicle;
-    if (occasionInput && prefill.occasion) occasionInput.value = prefill.occasion;
+    if (vehicleInput && prefill.vehicle) {
+      const hasOpt = Array.from(vehicleInput.options || []).some((o) => o.value === prefill.vehicle);
+      if (hasOpt) vehicleInput.value = prefill.vehicle;
+    }
+    if (occasionInput && prefill.occasion) {
+      const hasOcc = Array.from(occasionInput.options || []).some((o) => o.value === prefill.occasion);
+      if (hasOcc) occasionInput.value = prefill.occasion;
+    }
     if (paxInput && prefill.passengers) paxInput.value = prefill.passengers;
     if (pickupInput && prefill.pickup) pickupInput.value = prefill.pickup;
     if (dateInput && prefill.date) dateInput.value = prefill.date;
@@ -1324,8 +1469,60 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
+    setBookingStep(1);
     openModal(bookingModal);
   };
+
+  // Multi-step modal navigation, steppers & trip toggle
+  bookingModal?.addEventListener('click', (e) => {
+    const nextBtn = e.target.closest('[data-booking-next]');
+    if (nextBtn) {
+      setBookingStep(currentBookingStep + 1);
+      return;
+    }
+
+    const prevBtn = e.target.closest('[data-booking-prev]');
+    if (prevBtn) {
+      setBookingStep(currentBookingStep - 1);
+      return;
+    }
+
+    const stepBtn = e.target.closest('[data-step-indicator]');
+    if (stepBtn) {
+      const targetStep = Number(stepBtn.getAttribute('data-step-indicator'));
+      if (targetStep <= currentBookingStep || targetStep === currentBookingStep + 1) {
+        setBookingStep(targetStep);
+      }
+      return;
+    }
+
+    const stepperBtn = e.target.closest('[data-stepper-target]');
+    if (stepperBtn) {
+      const targetId = stepperBtn.getAttribute('data-stepper-target');
+      const delta = Number(stepperBtn.getAttribute('data-stepper-delta') || 1);
+      const input = document.getElementById(targetId);
+      if (input) {
+        const min = Number(input.min || 0);
+        const max = Number(input.max || 99);
+        const nextVal = Math.min(max, Math.max(min, Number(input.value || 0) + delta));
+        input.value = nextVal;
+      }
+      return;
+    }
+
+    const tripBtn = e.target.closest('[data-trip-choice]');
+    if (tripBtn) {
+      const val = tripBtn.getAttribute('data-trip-choice');
+      const hiddenTrip = document.getElementById('modal-trip-type');
+      if (hiddenTrip) hiddenTrip.value = val;
+      bookingModal.querySelectorAll('[data-trip-choice]').forEach((b) => {
+        b.classList.remove('border-[#00ace5]', 'bg-[#00ace5]/20', 'text-white');
+        b.classList.add('border-white/10', 'bg-white/5', 'text-slate-300');
+      });
+      tripBtn.classList.add('border-[#00ace5]', 'bg-[#00ace5]/20', 'text-white');
+      tripBtn.classList.remove('border-white/10', 'bg-white/5', 'text-slate-300');
+    }
+  });
 
   document.addEventListener('click', (e) => {
     const compareBtn = e.target.closest('[data-toggle-compare]');
@@ -1760,15 +1957,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   bookingForm?.addEventListener('submit', (e) => {
     e.preventDefault();
-    const refCode = 'DL-' + Math.floor(100000 + Math.random() * 900000);
-    const nameVal = document.getElementById('modal-name')?.value || 'Valued Client';
+    const refCode = 'FT-' + Math.floor(100000 + Math.random() * 900000);
+    const nameVal = document.getElementById('modal-name')?.value?.trim() || 'Valued Client';
     const vehVal = document.getElementById('modal-vehicle')?.value || 'Executive Minibus';
+    const paxVal = document.getElementById('modal-passengers')?.value || '16';
+    const dateVal = document.getElementById('modal-date')?.value || '';
 
     document.getElementById('booking-ref-code').textContent = refCode;
     document.getElementById('booking-confirm-summary').textContent =
-      `Thank you, ${nameVal}. Your priority request for "${vehVal}" has been logged with our 24/7 Pudsey dispatch desk.`;
+      `Thank you, ${nameVal}. Your priority request for "${vehVal}" (${paxVal} passengers${dateVal ? ' · ' + dateVal : ''}) has been logged with our 24/7 dispatch desk.`;
 
     bookingForm.classList.add('hidden');
+    document.getElementById('booking-stepper')?.classList.add('hidden');
     bookingSuccess?.classList.remove('hidden');
     showToast(`Priority quote logged (${refCode})`);
   });
