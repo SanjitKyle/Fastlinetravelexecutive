@@ -1,4 +1,4 @@
-// Dallas Minibuses & Limousines — Full Interactive Suite
+// Fastline Travel Executive — Full Interactive Suite
 // Includes: Scroll Progress, Animated Counters, Route Presets & Split-Per-Person Calculator,
 // Cabin Hotspots, Fleet Compare Tray & Modal, Search/Filter, FAQ Accordion & Booking Dispatch
 
@@ -458,11 +458,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (!header) return;
     if (scrollTop > 30) {
-      header.classList.add('glass-nav');
-      header.classList.remove('bg-gradient-to-b', 'from-black/80', 'to-transparent');
+      header.classList.add('shadow-md', 'bg-white');
+      header.classList.remove('bg-white/95', 'shadow-sm');
     } else {
-      header.classList.remove('glass-nav');
-      header.classList.add('bg-gradient-to-b', 'from-black/80', 'to-transparent');
+      header.classList.remove('shadow-md', 'bg-white');
+      header.classList.add('bg-white/95', 'shadow-sm');
     }
   };
   window.addEventListener('scroll', handleScroll, { passive: true });

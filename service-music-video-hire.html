@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Music Video &amp; Artist Tour Transport | Dallas Minibuses &amp; Limousines</title>
+  <title>Music Video &amp; Artist Tour Transport | Fastline Travel Executive</title>
   <meta name="description" content="Discreet privacy-glass VIP Mercedes Sprinters and executive touring buses for UK music artists, management &amp; tour crew." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,41 +12,33 @@
   <script>
     tailwind.config = { theme: { extend: { fontFamily: { sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'], serif: ['Fraunces', 'Georgia', 'serif'], tech: ['Plus Jakarta Sans', 'sans-serif'] } } } };
   </script>
-  <link rel="stylesheet" href="assets/styles.css?v=20261221-1" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261223-1" />
 </head>
 <body class="bg-[#0f1416] text-[#1e201e] antialiased selection:bg-[#00ace5] selection:text-white">
   <div id="scroll-progress"></div>
 
   <!-- HEADER -->
-  <header id="main-header" class="fixed inset-x-0 top-0 z-50 transition-all duration-300 bg-gradient-to-b from-black/80 to-transparent">
-    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
-      <a href="index.html" class="group flex items-center gap-3">
-        <div class="flex h-9 w-9 items-center justify-center rounded-xl border border-[#00ace5]/40 bg-[#00ace5]/10 text-[#00ace5] transition group-hover:bg-[#00ace5] group-hover:text-white">
-          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-          </svg>
-        </div>
-        <div class="leading-none">
-          <span class="block text-base font-bold tracking-wider text-white sm:text-lg">
-            <span class="text-[#00ace5]">DALLAS</span> MINIBUSES
-          </span>
-          <span class="mt-1 block text-[10px] font-medium uppercase tracking-[0.24em] text-slate-400">
-            &amp; Limousines UK
-          </span>
-        </div>
+  <header id="main-header" class="fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 bg-white/95 shadow-sm backdrop-blur-md transition-all duration-300">
+    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:h-[88px] sm:px-8">
+      <a href="index.html" class="group flex shrink-0 items-center">
+        <img
+          src="public/images/fastline-logo.png"
+          alt="Fastline Travel Executive"
+          class="h-16 w-auto object-contain py-0.5 transition duration-300 group-hover:scale-[1.02] sm:h-[76px]"
+        />
       </a>
 
-      <nav class="hidden items-center gap-7 text-[13px] font-medium tracking-wide text-slate-200 lg:flex">
-        <a href="index.html" class="hover:text-[#00ace5] transition">Home</a>
-        <a href="about.html" class="hover:text-[#00ace5] transition">About</a>
-        <a href="fleet.html" class="hover:text-[#00ace5] transition">Fleet</a>
-        <a href="services.html" class="text-[#00ace5] font-semibold transition">Services</a>
-        <a href="blog.html" class="hover:text-[#00ace5] transition">Blogs</a>
-        <a href="contact.html" class="hover:text-[#00ace5] transition">Contact</a>
+      <nav class="hidden items-center gap-7 text-[13px] font-semibold tracking-wide lg:flex">
+        <a href="index.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Home</a>
+        <a href="about.html" class="text-[#131a1b] hover:text-[#00ace5] transition">About</a>
+        <a href="fleet.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Fleet</a>
+        <a href="services.html" class="text-[#00ace5] font-bold transition">Services</a>
+        <a href="blog.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Blogs</a>
+        <a href="contact.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Contact</a>
       </nav>
 
       <div class="hidden items-center gap-4 lg:flex">
-        <a href="tel:+447856689372" class="text-xs font-semibold tracking-wide text-slate-200 hover:text-[#00ace5] transition">
+        <a href="tel:+447856689372" class="text-xs font-bold tracking-wide text-[#131a1b] hover:text-[#00ace5] transition">
           07856 689372
         </a>
         <button
@@ -62,9 +54,9 @@
         id="mobile-menu-btn"
         type="button"
         aria-label="Open menu"
-        class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white backdrop-blur-md lg:hidden"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-[#131a1b] transition hover:border-[#00ace5] hover:text-[#00ace5] lg:hidden"
       >
-        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
         </svg>
       </button>
@@ -75,8 +67,10 @@
   <div id="mobile-drawer" class="modal-backdrop fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm lg:hidden">
     <div class="modal-panel ml-auto flex h-full w-80 max-w-full flex-col justify-between border-l border-white/10 bg-[#131a1b] p-7 text-white shadow-2xl">
       <div>
-        <div class="flex items-center justify-between border-b border-white/10 pb-5">
-          <span class="text-base font-bold tracking-wider"><span class="text-[#00ace5]">DALLAS</span> MINIBUSES</span>
+        <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-5">
+          <a href="index.html" class="inline-flex items-center rounded-xl bg-white px-2.5 py-1.5 shadow-sm">
+            <img src="public/images/fastline-logo.png" alt="Fastline Travel Executive" class="h-11 w-auto object-contain" />
+          </a>
           <button id="close-mobile-btn" type="button" class="rounded-lg bg-white/5 p-2 text-slate-300 hover:text-white">
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -86,7 +80,7 @@
         <nav class="mt-7 flex flex-col gap-3 text-sm font-medium">
           <a href="index.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Home</a>
           <a href="about.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">About Us</a>
-          <a href="fleet.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Minibus &amp; Limo Fleet</a>
+          <a href="fleet.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Minibus &amp; Coach Fleet</a>
           <a href="services.html" class="mobile-nav-link rounded-xl bg-white/5 px-3 py-2.5 text-[#00ace5]">Services</a>
           <a href="blog.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Travel Guides &amp; Blogs</a>
           <a href="contact.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Contact</a>
@@ -104,7 +98,7 @@
   </div>
 
   <!-- SPLIT-GRID LUXURY HERO -->
-  <section class="relative flex min-h-[64vh] items-center overflow-hidden bg-[#0f1416] pt-32 pb-16 lg:pt-36 lg:pb-20">
+  <section class="relative flex min-h-[64vh] items-center overflow-hidden bg-[#0f1416] pt-24 pb-12 sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
     <img src="public/images/hero-minibus.jpg" alt="Music Video &amp; Artist Tour VIP Sprinter" class="hero-ken-burns absolute inset-0 h-full w-full object-cover" />
     <div class="absolute inset-0 bg-gradient-to-r from-[#0b1012]/95 via-[#0f1416]/80 to-[#0f1416]/45"></div>
     <div class="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8">
@@ -154,7 +148,7 @@
   </section>
 
   <!-- EDITORIAL OVERVIEW & LAYERED SHOWCASE (#f8faff) -->
-  <section class="bg-[#f8faff] py-20 lg:py-24">
+  <section class="bg-[#f8faff] py-14 sm:py-16 lg:py-24">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
       <div class="reveal grid items-center gap-12 lg:grid-cols-12">
         <div class="lg:col-span-6">
@@ -187,22 +181,22 @@
   </section>
 
   <!-- SERVICE PILLARS / PROCESS (DARK LUXURY) -->
-  <section class="bg-luxury-dark py-20 text-white lg:py-24">
+  <section class="bg-luxury-dark py-14 sm:py-20 text-white lg:py-24">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
       <div class="reveal text-center">
         <span class="text-xs font-bold uppercase tracking-widest text-[#00ace5]">Arena &amp; Studio Logistics</span>
         <h2 class="font-serif-luxury mt-2 text-3xl font-bold sm:text-5xl">Built For Touring Artists &amp; Labels</h2>
       </div>
       <div class="reveal mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
-        <div class="rounded-[22px] border border-white/10 bg-white/[0.03] p-7 backdrop-blur-md transition hover:border-[#00ace5]/40"><span class="text-xs font-bold uppercase tracking-widest text-[#00ace5]">01 · Artist Lounge</span><h3 class="font-serif-luxury mt-2 text-2xl font-bold">12–16 Seat VIP Sprinters</h3><p class="mt-2 text-sm leading-relaxed text-slate-300">Reclining Nappa leather chairs, chilled drinks bar, 5G Wi-Fi &amp; blackout privacy glazing.</p></div>
-        <div class="rounded-[22px] border border-white/10 bg-white/[0.03] p-7 backdrop-blur-md transition hover:border-[#00ace5]/40"><span class="text-xs font-bold uppercase tracking-widest text-[#00ace5]">02 · Music Shoots</span><h3 class="font-serif-luxury mt-2 text-2xl font-bold">Interior &amp; Location Support</h3><p class="mt-2 text-sm leading-relaxed text-slate-300">Dimmable cyan cabin lighting and studio audio ready for night-shoot scenes and crew rest.</p></div>
-        <div class="rounded-[22px] border border-white/10 bg-white/[0.03] p-7 backdrop-blur-md transition hover:border-[#00ace5]/40"><span class="text-xs font-bold uppercase tracking-widest text-[#00ace5]">03 · UK Arena Runs</span><h3 class="font-serif-luxury mt-2 text-2xl font-bold">Multi-City Tour Transfers</h3><p class="mt-2 text-sm leading-relaxed text-slate-300">Seamless hotel-to-venue transfers across Leeds, Manchester, London, Birmingham &amp; Glasgow.</p></div>
+        <div class="rounded-[22px] border border-white/10 bg-white/[0.03] p-5 sm:p-7 backdrop-blur-md transition hover:border-[#00ace5]/40"><span class="text-xs font-bold uppercase tracking-widest text-[#00ace5]">01 · Artist Lounge</span><h3 class="font-serif-luxury mt-2 text-2xl font-bold">12–16 Seat VIP Sprinters</h3><p class="mt-2 text-sm leading-relaxed text-slate-300">Reclining Nappa leather chairs, chilled drinks bar, 5G Wi-Fi &amp; blackout privacy glazing.</p></div>
+        <div class="rounded-[22px] border border-white/10 bg-white/[0.03] p-5 sm:p-7 backdrop-blur-md transition hover:border-[#00ace5]/40"><span class="text-xs font-bold uppercase tracking-widest text-[#00ace5]">02 · Music Shoots</span><h3 class="font-serif-luxury mt-2 text-2xl font-bold">Interior &amp; Location Support</h3><p class="mt-2 text-sm leading-relaxed text-slate-300">Dimmable cyan cabin lighting and studio audio ready for night-shoot scenes and crew rest.</p></div>
+        <div class="rounded-[22px] border border-white/10 bg-white/[0.03] p-5 sm:p-7 backdrop-blur-md transition hover:border-[#00ace5]/40"><span class="text-xs font-bold uppercase tracking-widest text-[#00ace5]">03 · UK Arena Runs</span><h3 class="font-serif-luxury mt-2 text-2xl font-bold">Multi-City Tour Transfers</h3><p class="mt-2 text-sm leading-relaxed text-slate-300">Seamless hotel-to-venue transfers across Leeds, Manchester, London, Birmingham &amp; Glasgow.</p></div>
       </div>
     </div>
   </section>
 
   <!-- RECOMMENDED MINIBUSES & COACHES (#f8faff) -->
-  <section class="bg-[#f8faff] py-20 lg:py-24">
+  <section class="bg-[#f8faff] py-14 sm:py-16 lg:py-24">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
       <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
@@ -213,15 +207,15 @@
       </div>
 
       <div class="reveal mt-10 grid grid-cols-1 gap-7 md:grid-cols-3">
-        <div class="luxury-card overflow-hidden rounded-[22px] border border-[#ecf2ff] bg-white shadow-sm"><img src="public/images/fleet-minibus-party.jpg" alt="Mercedes-Benz Sprinter VIP Event Edition" class="aspect-[16/10] w-full object-cover" /><div class="p-7"><span class="text-[11px] font-bold uppercase tracking-widest text-[#00ace5]">16 Seats · Night VIP</span><h3 class="font-serif-luxury mt-1 text-2xl font-bold text-[#1e201e]">Mercedes-Benz Sprinter VIP Event Edition</h3><p class="mt-2 text-sm text-slate-600">Blackout privacy glass, cyan LED ceiling &amp; studio Bluetooth surround sound.</p><button type="button" data-open-booking data-occasion="Music Video Hire" data-vehicle="Mercedes-Benz Sprinter VIP Event Edition" class="mt-5 w-full rounded-full bg-[#00ace5] py-2.5 text-xs font-bold text-white hover:bg-[#009ad2] transition">Book Night Sprinter</button></div></div>
-        <div class="luxury-card overflow-hidden rounded-[22px] border border-[#ecf2ff] bg-white shadow-sm"><img src="public/images/fleet-minibus-blue.jpg" alt="12-Seat Jet-Class FBO Minibus" class="aspect-[16/10] w-full object-cover" /><div class="p-7"><span class="text-[11px] font-bold uppercase tracking-widest text-[#00ace5]">12 Seats · Jet-Class</span><h3 class="font-serif-luxury mt-1 text-2xl font-bold text-[#1e201e]">12-Seat Jet-Class FBO Minibus</h3><p class="mt-2 text-sm text-slate-600">Midnight sapphire Sprinter for artist airport/FBO pickups and management teams.</p><button type="button" data-open-booking data-occasion="Music Video Hire" data-vehicle="12-Seat Jet-Class FBO Minibus" class="mt-5 w-full rounded-full bg-[#00ace5] py-2.5 text-xs font-bold text-white hover:bg-[#009ad2] transition">Book 12-Seater</button></div></div>
-        <div class="luxury-card overflow-hidden rounded-[22px] border border-[#ecf2ff] bg-white shadow-sm"><img src="public/images/fleet-coach-28seat.jpg" alt="28-Seat Executive Luxury Touring Bus" class="aspect-[16/10] w-full object-cover" /><div class="p-7"><span class="text-[11px] font-bold uppercase tracking-widest text-[#00ace5]">28 Seats · Tour Crew</span><h3 class="font-serif-luxury mt-1 text-2xl font-bold text-[#1e201e]">28-Seat Executive Luxury Touring Bus</h3><p class="mt-2 text-sm text-slate-600">Keep band, dancers &amp; production crew together between UK tour dates.</p><button type="button" data-open-booking data-occasion="Music Video Hire" data-vehicle="28-Seat Executive Luxury Touring Bus" class="mt-5 w-full rounded-full bg-[#00ace5] py-2.5 text-xs font-bold text-white hover:bg-[#009ad2] transition">Book 28-Seater</button></div></div>
+        <div class="luxury-card overflow-hidden rounded-[22px] border border-[#ecf2ff] bg-white shadow-sm"><img src="public/images/fleet-minibus-party.jpg" alt="Mercedes-Benz Sprinter VIP Event Edition" class="aspect-[16/10] w-full object-cover" /><div class="p-5 sm:p-7"><span class="text-[11px] font-bold uppercase tracking-widest text-[#00ace5]">16 Seats · Night VIP</span><h3 class="font-serif-luxury mt-1 text-2xl font-bold text-[#1e201e]">Mercedes-Benz Sprinter VIP Event Edition</h3><p class="mt-2 text-sm text-slate-600">Blackout privacy glass, cyan LED ceiling &amp; studio Bluetooth surround sound.</p><button type="button" data-open-booking data-occasion="Music Video Hire" data-vehicle="Mercedes-Benz Sprinter VIP Event Edition" class="mt-5 w-full rounded-full bg-[#00ace5] py-2.5 text-xs font-bold text-white hover:bg-[#009ad2] transition">Book Night Sprinter</button></div></div>
+        <div class="luxury-card overflow-hidden rounded-[22px] border border-[#ecf2ff] bg-white shadow-sm"><img src="public/images/fleet-minibus-blue.jpg" alt="12-Seat Jet-Class FBO Minibus" class="aspect-[16/10] w-full object-cover" /><div class="p-5 sm:p-7"><span class="text-[11px] font-bold uppercase tracking-widest text-[#00ace5]">12 Seats · Jet-Class</span><h3 class="font-serif-luxury mt-1 text-2xl font-bold text-[#1e201e]">12-Seat Jet-Class FBO Minibus</h3><p class="mt-2 text-sm text-slate-600">Midnight sapphire Sprinter for artist airport/FBO pickups and management teams.</p><button type="button" data-open-booking data-occasion="Music Video Hire" data-vehicle="12-Seat Jet-Class FBO Minibus" class="mt-5 w-full rounded-full bg-[#00ace5] py-2.5 text-xs font-bold text-white hover:bg-[#009ad2] transition">Book 12-Seater</button></div></div>
+        <div class="luxury-card overflow-hidden rounded-[22px] border border-[#ecf2ff] bg-white shadow-sm"><img src="public/images/fleet-coach-28seat.jpg" alt="28-Seat Executive Luxury Touring Bus" class="aspect-[16/10] w-full object-cover" /><div class="p-5 sm:p-7"><span class="text-[11px] font-bold uppercase tracking-widest text-[#00ace5]">28 Seats · Tour Crew</span><h3 class="font-serif-luxury mt-1 text-2xl font-bold text-[#1e201e]">28-Seat Executive Luxury Touring Bus</h3><p class="mt-2 text-sm text-slate-600">Keep band, dancers &amp; production crew together between UK tour dates.</p><button type="button" data-open-booking data-occasion="Music Video Hire" data-vehicle="28-Seat Executive Luxury Touring Bus" class="mt-5 w-full rounded-full bg-[#00ace5] py-2.5 text-xs font-bold text-white hover:bg-[#009ad2] transition">Book 28-Seater</button></div></div>
       </div>
     </div>
   </section>
 
   <!-- SERVICE FAQ ACCORDION (#eff3fd) -->
-  <section class="bg-[#eff3fd] py-20">
+  <section class="bg-[#eff3fd] py-14 sm:py-20">
     <div class="mx-auto max-w-4xl px-5 sm:px-8">
       <div class="reveal text-center">
         <span class="text-xs font-bold uppercase tracking-widest text-[#008cbf]">Common Questions</span>
@@ -238,7 +232,7 @@
   <!-- CTA & CROSS-LINKS (DARK LUXURY) -->
   <section class="bg-luxury-dark py-16 text-white">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
-      <div class="rounded-[26px] border border-white/10 bg-white/[0.03] p-8 sm:p-10">
+      <div class="rounded-[26px] border border-white/10 bg-white/[0.03] p-5 sm:p-8 lg:p-10">
         <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
           <div>
             <span class="text-xs font-bold uppercase tracking-widest text-[#fabc3f]">24/7 UK Dispatch · Ready When You Are</span>
@@ -261,7 +255,7 @@
     <div class="pointer-events-none absolute -top-32 left-1/2 h-64 w-full max-w-[36rem] -translate-x-1/2 rounded-full bg-[#00ace5]/10 blur-[110px]"></div>
 
     <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
-      <div class="reveal mb-16 flex flex-col justify-between gap-6 rounded-[26px] border border-white/10 bg-gradient-to-r from-[#192026] via-[#131a1b] to-[#192026] p-7 shadow-2xl sm:p-9 lg:flex-row lg:items-center">
+      <div class="reveal mb-16 flex flex-col justify-between gap-6 rounded-[26px] border border-white/10 bg-gradient-to-r from-[#192026] via-[#131a1b] to-[#192026] p-5 sm:p-7 shadow-2xl sm:p-9 lg:flex-row lg:items-center">
         <div>
           <div class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#00ace5]">
             <span class="h-2 w-2 rounded-full bg-[#00ace5]"></span>
@@ -296,20 +290,16 @@
 
       <div class="grid grid-cols-1 gap-12 border-b border-white/10 pb-14 md:grid-cols-2 lg:grid-cols-12">
         <div class="lg:col-span-4">
-          <a href="index.html" class="inline-flex items-center gap-3">
-            <div class="flex h-9 w-9 items-center justify-center rounded-xl border border-[#00ace5]/40 bg-[#00ace5]/10 text-[#00ace5]">
-              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-            </div>
-            <div>
-              <span class="block text-lg font-bold tracking-wider text-white"><span class="text-[#00ace5]">DALLAS</span> MINIBUSES</span>
-              <span class="block text-[10px] font-medium uppercase tracking-[0.22em] text-slate-400">&amp; Limousines UK</span>
-            </div>
+          <a href="index.html" class="inline-flex items-center rounded-2xl bg-white px-4 py-2.5 shadow-lg transition hover:scale-[1.02]">
+            <img
+              src="public/images/fastline-logo.png"
+              alt="Fastline Travel Executive"
+              class="h-16 w-auto object-contain sm:h-20"
+            />
           </a>
 
           <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-400">
-            At Dallas Limousines &amp; Minibuses, we epitomise elegance, safety, and punctuality. From executive 12–24 seater Sprinters to 33-seat touring coaches, we elevate every UK journey.
+            At Fastline Travel Executive, we epitomise elegance, safety, and punctuality. From executive 12–24 seater Sprinters to 33-seat touring coaches, we elevate every UK journey.
           </p>
 
           <div class="mt-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-[11px] font-medium text-slate-200">
@@ -390,28 +380,8 @@
         </div>
       </div>
 
-      <div class="mt-8 flex flex-col gap-5 border-b border-white/5 pb-7 text-xs md:flex-row md:items-center md:justify-between">
-        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[11px]">
-          <span class="font-semibold uppercase tracking-widest text-slate-500">Partner Network:</span>
-          <a href="https://sheffieldlimohire.co.uk/" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">Sheffield Limousine Hire</a>
-          <span class="text-white/15">•</span>
-          <a href="https://groundlinktravel.com/" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">Groundlink Travel</a>
-          <span class="text-white/15">•</span>
-          <a href="https://5thavenuelimousines.co.uk/" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">5th Limousine Hire</a>
-        </div>
-        <a
-          href="#"
-          class="inline-flex items-center gap-2 self-start rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[11px] font-semibold text-slate-300 transition hover:border-[#00ace5] hover:text-[#00ace5]"
-        >
-          Back to Top
-          <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
-          </svg>
-        </a>
-      </div>
-
       <div class="mt-6 flex flex-col items-center justify-between gap-4 text-[11px] text-slate-500 sm:flex-row">
-        <p>© All Rights Reserved 2026 Dallas Limousines &amp; Minibuses Ltd.</p>
+        <p>© All Rights Reserved 2026 Fastline Travel Executive Ltd.</p>
         <div class="flex flex-wrap justify-center gap-5">
           <a href="https://dallaslimousines.co.uk/privacy.php" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">Privacy Policy</a>
           <a href="https://dallaslimousines.co.uk/cookie.php" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">Cookie Policy</a>
@@ -458,6 +428,6 @@
       </div>
     </div>
   </div>
-  <script src="assets/app.js?v=20261219-2"></script>
+  <script src="assets/app.js?v=20261223-1"></script>
 </body>
 </html>

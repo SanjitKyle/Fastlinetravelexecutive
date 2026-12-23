@@ -1,4 +1,4 @@
-/* Rich, smooth luxury motion system for Dallas Minibuses & Limousines */
+/* Rich, smooth luxury motion system for Fastline Travel Executive */
 :root {
   --brand-cyan: #00ace5;
   --brand-cyan-hover: #009ad2;
@@ -224,11 +224,11 @@ header nav a.text-\[\#00ace5\]::after {
 
 /* Glass Navbar */
 .glass-nav {
-  background: rgba(15, 20, 22, 0.88);
+  background: rgba(255, 255, 255, 0.98);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 12px 36px -10px rgba(0, 0, 0, 0.45);
+  border-bottom: 1px solid rgba(15, 20, 22, 0.08);
+  box-shadow: 0 10px 30px -12px rgba(15, 20, 22, 0.14);
 }
 
 /* Interactive 3D Tilt + Pointer Spotlight Card */
@@ -529,10 +529,14 @@ iframe {
     text-align: center;
   }
 
-  /* Comfortable mobile spacing on review, glass, and footer CTA cards */
+  /* Comfortable mobile spacing on review, glass, luxury, and CTA cards */
   #reviews article {
-    padding: 1.5rem !important;
+    padding: 1.375rem !important;
     border-radius: 22px !important;
+  }
+
+  .luxury-card {
+    border-radius: 20px !important;
   }
 
   .glass-panel {
@@ -548,17 +552,71 @@ iframe {
     padding: 1.25rem;
   }
 
+  /* Smooth horizontal scrolling for wide data/comparison tables inside modals */
+  .modal-panel table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Prevent flex/grid children from forcing horizontal overflow */
+  section > div,
+  article,
+  footer > div {
+    min-width: 0;
+  }
+
+  /* Gallery mosaic tiles look balanced on narrow phones */
+  #gallery-grid > button {
+    min-height: 200px;
+  }
+
   /* Prevent very long email addresses or URLs from overflowing cards */
   footer a,
   footer p,
+  footer li,
+  a,
+  p {
+    overflow-wrap: break-word;
+  }
+
+  footer a,
   footer li {
     overflow-wrap: anywhere;
+  }
+
+  /* Footer CTA buttons stack cleanly full-width on small devices */
+  footer .btn-shine {
+    width: 100%;
+    justify-content: center;
   }
 
   /* Slightly tighten word-reveal line clipping for mobile wrapping */
   .word-mask {
     padding-bottom: 0.1em;
     margin-bottom: -0.1em;
+  }
+}
+
+@media (max-width: 420px) {
+  .font-serif-luxury {
+    letter-spacing: -0.02em;
+  }
+
+  section h2.font-serif-luxury {
+    font-size: 1.85rem;
+    line-height: 1.15;
+  }
+
+  #booking-modal .modal-panel {
+    padding: 1.25rem !important;
+    border-radius: 20px !important;
+  }
+
+  .btn-shine {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
   }
 }
 

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us | Dallas Minibuses & Limousines UK</title>
-  <meta name="description" content="Established in the early 2000s in Stanningley, Pudsey, Dallas Minibuses & Limousines delivers 24/7 UK luxury minibus hire and chauffeur transport." />
+  <title>About Us | Fastline Travel Executive UK</title>
+  <meta name="description" content="Established in the early 2000s in Stanningley, Pudsey, Fastline Travel Executive delivers 24/7 UK luxury minibus hire and chauffeur transport." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -12,41 +12,33 @@
   <script>
     tailwind.config = { theme: { extend: { fontFamily: { sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'], serif: ['Fraunces', 'Georgia', 'serif'], tech: ['Plus Jakarta Sans', 'sans-serif'] } } } };
   </script>
-  <link rel="stylesheet" href="assets/styles.css?v=20261221-1" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261223-1" />
 </head>
 <body class="bg-[#0f1416] text-[#1e201e] antialiased selection:bg-[#00ace5] selection:text-white">
   <div id="scroll-progress"></div>
 
   <!-- HEADER -->
-  <header id="main-header" class="fixed inset-x-0 top-0 z-50 transition-all duration-300 bg-gradient-to-b from-black/80 to-transparent">
-    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
-      <a href="index.html" class="group flex items-center gap-3">
-        <div class="flex h-9 w-9 items-center justify-center rounded-xl border border-[#00ace5]/40 bg-[#00ace5]/10 text-[#00ace5] transition group-hover:bg-[#00ace5] group-hover:text-white">
-          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-          </svg>
-        </div>
-        <div class="leading-none">
-          <span class="block text-base font-bold tracking-wider text-white sm:text-lg">
-            <span class="text-[#00ace5]">DALLAS</span> MINIBUSES
-          </span>
-          <span class="mt-1 block text-[10px] font-medium uppercase tracking-[0.24em] text-slate-400">
-            &amp; Limousines UK
-          </span>
-        </div>
+  <header id="main-header" class="fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 bg-white/95 shadow-sm backdrop-blur-md transition-all duration-300">
+    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:h-[88px] sm:px-8">
+      <a href="index.html" class="group flex shrink-0 items-center">
+        <img
+          src="public/images/fastline-logo.png"
+          alt="Fastline Travel Executive"
+          class="h-16 w-auto object-contain py-0.5 transition duration-300 group-hover:scale-[1.02] sm:h-[76px]"
+        />
       </a>
 
-      <nav class="hidden items-center gap-7 text-[13px] font-medium tracking-wide text-slate-200 lg:flex">
-        <a href="index.html" class="hover:text-[#00ace5] transition">Home</a>
-        <a href="about.html" class="text-[#00ace5] font-semibold transition">About</a>
-        <a href="fleet.html" class="hover:text-[#00ace5] transition">Fleet</a>
-        <a href="services.html" class="hover:text-[#00ace5] transition">Services</a>
-        <a href="blog.html" class="hover:text-[#00ace5] transition">Blogs</a>
-        <a href="contact.html" class="hover:text-[#00ace5] transition">Contact</a>
+      <nav class="hidden items-center gap-7 text-[13px] font-semibold tracking-wide lg:flex">
+        <a href="index.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Home</a>
+        <a href="about.html" class="text-[#00ace5] font-bold transition">About</a>
+        <a href="fleet.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Fleet</a>
+        <a href="services.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Services</a>
+        <a href="blog.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Blogs</a>
+        <a href="contact.html" class="text-[#131a1b] hover:text-[#00ace5] transition">Contact</a>
       </nav>
 
       <div class="hidden items-center gap-4 lg:flex">
-        <a href="tel:+447856689372" class="text-xs font-semibold tracking-wide text-slate-200 hover:text-[#00ace5] transition">
+        <a href="tel:+447856689372" class="text-xs font-bold tracking-wide text-[#131a1b] hover:text-[#00ace5] transition">
           07856 689372
         </a>
         <button
@@ -62,9 +54,9 @@
         id="mobile-menu-btn"
         type="button"
         aria-label="Open menu"
-        class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white backdrop-blur-md lg:hidden"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-[#131a1b] transition hover:border-[#00ace5] hover:text-[#00ace5] lg:hidden"
       >
-        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
         </svg>
       </button>
@@ -75,8 +67,10 @@
   <div id="mobile-drawer" class="modal-backdrop fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm lg:hidden">
     <div class="modal-panel ml-auto flex h-full w-80 max-w-full flex-col justify-between border-l border-white/10 bg-[#131a1b] p-7 text-white shadow-2xl">
       <div>
-        <div class="flex items-center justify-between border-b border-white/10 pb-5">
-          <span class="text-base font-bold tracking-wider"><span class="text-[#00ace5]">DALLAS</span> MINIBUSES</span>
+        <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-5">
+          <a href="index.html" class="inline-flex items-center rounded-xl bg-white px-2.5 py-1.5 shadow-sm">
+            <img src="public/images/fastline-logo.png" alt="Fastline Travel Executive" class="h-11 w-auto object-contain" />
+          </a>
           <button id="close-mobile-btn" type="button" class="rounded-lg bg-white/5 p-2 text-slate-300 hover:text-white">
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -86,7 +80,7 @@
         <nav class="mt-7 flex flex-col gap-3 text-sm font-medium">
           <a href="index.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Home</a>
           <a href="about.html" class="mobile-nav-link rounded-xl bg-white/5 px-3 py-2.5 text-[#00ace5]">About Us</a>
-          <a href="fleet.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Minibus &amp; Limo Fleet</a>
+          <a href="fleet.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Minibus &amp; Coach Fleet</a>
           <a href="services.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Services</a>
           <a href="blog.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Travel Guides &amp; Blogs</a>
           <a href="contact.html" class="mobile-nav-link rounded-xl px-3 py-2.5 hover:bg-white/5 hover:text-[#00ace5]">Contact</a>
@@ -104,8 +98,8 @@
   </div>
 
   <!-- PAGE HERO BANNER -->
-  <section class="relative flex min-h-[54vh] items-end overflow-hidden bg-[#0f1416] pt-32 pb-16">
-    <img src="public/images/fleet-minibus-silver.jpg" alt="Dallas Executive Silver Minibus at English Country Manor" class="hero-ken-burns absolute inset-0 h-full w-full object-cover" />
+  <section class="relative flex min-h-[54vh] items-end overflow-hidden bg-[#0f1416] pt-24 pb-12 sm:pt-32 sm:pb-16">
+    <img src="public/images/fleet-minibus-silver.jpg" alt="Fastline Travel Executive Silver Minibus at English Country Manor" class="hero-ken-burns absolute inset-0 h-full w-full object-cover" />
     <div class="absolute inset-0 bg-gradient-to-t from-[#0f1416] via-[#0f1416]/75 to-black/45"></div>
     <div class="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8">
       <div class="flex items-center gap-2 text-xs font-medium text-slate-300">
@@ -123,7 +117,7 @@
   </section>
 
   <!-- HERITAGE & SAFETY STORY (#f8faff) -->
-  <section class="bg-[#f8faff] py-24">
+  <section class="bg-[#f8faff] py-14 sm:py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
       <div class="reveal grid items-center gap-14 lg:grid-cols-12">
         <div class="relative lg:col-span-6">
@@ -142,7 +136,7 @@
             Your Comfort and Safety Are Our <span class="text-[#00ace5]">Top Priorities</span>
           </h2>
           <p class="mt-4 text-base leading-relaxed text-slate-600">
-            Catering to corporate teams, wedding parties, and VIP clientele nationwide, Dallas Minibuses &amp; Limousines has grown from our West Yorkshire roots into one of the UK's most trusted specialist group and prestige transport operators.
+            Catering to corporate teams, wedding parties, and VIP clientele nationwide, Fastline Travel Executive has grown from our West Yorkshire roots into one of the UK's most trusted specialist group and prestige transport operators.
           </p>
           <p class="mt-3 text-base leading-relaxed text-slate-600">
             From 12–24 seater VIP Mercedes-Benz Sprinters and executive mini-coaches to Rolls-Royce Phantoms, our vehicles have graced major business summits, weddings, music productions, and film sets across Britain.
@@ -169,22 +163,22 @@
   </section>
 
   <!-- KPI COUNTER BAND (#192026) -->
-  <section class="bg-[#192026] py-20 text-white">
+  <section class="bg-[#192026] py-14 sm:py-20 text-white">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
       <div class="reveal grid grid-cols-2 gap-8 text-center lg:grid-cols-4">
-        <div class="rounded-2xl border border-white/10 bg-[#131a1b] p-7">
+        <div class="rounded-2xl border border-white/10 bg-[#131a1b] p-5 sm:p-7">
           <p class="font-display-tech text-4xl font-bold text-[#00ace5]" data-count-target="20" data-count-suffix="+">20+</p>
           <p class="mt-2 text-xs uppercase tracking-widest text-slate-400">Years Heritage</p>
         </div>
-        <div class="rounded-2xl border border-white/10 bg-[#131a1b] p-7">
+        <div class="rounded-2xl border border-white/10 bg-[#131a1b] p-5 sm:p-7">
           <p class="font-display-tech text-4xl font-bold text-white" data-count-target="24">24</p>
           <p class="mt-2 text-xs uppercase tracking-widest text-slate-400">Max Minibus Seats</p>
         </div>
-        <div class="rounded-2xl border border-white/10 bg-[#131a1b] p-7">
+        <div class="rounded-2xl border border-white/10 bg-[#131a1b] p-5 sm:p-7">
           <p class="font-display-tech text-4xl font-bold text-[#fabc3f]" data-count-target="4.9" data-count-decimals="1">4.9</p>
           <p class="mt-2 text-xs uppercase tracking-widest text-slate-400">Average Star Rating</p>
         </div>
-        <div class="rounded-2xl border border-white/10 bg-[#131a1b] p-7">
+        <div class="rounded-2xl border border-white/10 bg-[#131a1b] p-5 sm:p-7">
           <p class="font-display-tech text-4xl font-bold text-[#00ace5]">24/7</p>
           <p class="mt-2 text-xs uppercase tracking-widest text-slate-400">UK Dispatch Support</p>
         </div>
@@ -193,24 +187,24 @@
   </section>
 
   <!-- VERIFIED TESTIMONIALS (#eff3fd) -->
-  <section class="bg-[#eff3fd] py-24">
+  <section class="bg-[#eff3fd] py-14 sm:py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
       <div class="reveal text-center">
         <span class="text-xs font-semibold uppercase tracking-[0.22em] text-[#008cbf]">Verified UK Reviews</span>
         <h2 class="font-serif-luxury mt-2 text-4xl font-bold text-[#1e201e] sm:text-5xl">Trusted Across <span class="text-[#00ace5]">Yorkshire &amp; the UK</span></h2>
       </div>
       <div class="reveal mt-12 grid grid-cols-1 gap-7 md:grid-cols-3">
-        <div class="rounded-[22px] border border-[#ecf2ff] bg-white p-7 shadow-sm">
+        <div class="rounded-[22px] border border-[#ecf2ff] bg-white p-5 sm:p-7 shadow-sm">
           <span class="text-sm text-[#fabc3f]">★★★★★</span>
           <p class="mt-4 text-sm leading-relaxed text-slate-600">“Really professional service for my son’s prom, the boys loved it—really reasonable price, would definitely use again.”</p>
           <p class="mt-5 text-sm font-bold text-[#1e201e]">Alison Parkinson</p>
         </div>
-        <div class="rounded-[22px] border border-[#ecf2ff] bg-white p-7 shadow-sm">
+        <div class="rounded-[22px] border border-[#ecf2ff] bg-white p-5 sm:p-7 shadow-sm">
           <span class="text-sm text-[#fabc3f]">★★★★★</span>
           <p class="mt-4 text-sm leading-relaxed text-slate-600">“Amazing service and the driver was so polite and lovely. You made my future daughter-in-law very happy—thank you.”</p>
           <p class="mt-5 text-sm font-bold text-[#1e201e]">Bev Braddock</p>
         </div>
-        <div class="rounded-[22px] border border-[#ecf2ff] bg-white p-7 shadow-sm">
+        <div class="rounded-[22px] border border-[#ecf2ff] bg-white p-5 sm:p-7 shadow-sm">
           <span class="text-sm text-[#fabc3f]">★★★★★</span>
           <p class="mt-4 text-sm leading-relaxed text-slate-600">“Exceptional service! The vehicle was in pristine condition and booking was a breeze. Our whole group arrived on schedule.”</p>
           <p class="mt-5 text-sm font-bold text-[#1e201e]">Sarah Johnson</p>
@@ -225,7 +219,7 @@
     <div class="pointer-events-none absolute -top-32 left-1/2 h-64 w-full max-w-[36rem] -translate-x-1/2 rounded-full bg-[#00ace5]/10 blur-[110px]"></div>
 
     <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
-      <div class="reveal mb-16 flex flex-col justify-between gap-6 rounded-[26px] border border-white/10 bg-gradient-to-r from-[#192026] via-[#131a1b] to-[#192026] p-7 shadow-2xl sm:p-9 lg:flex-row lg:items-center">
+      <div class="reveal mb-16 flex flex-col justify-between gap-6 rounded-[26px] border border-white/10 bg-gradient-to-r from-[#192026] via-[#131a1b] to-[#192026] p-5 sm:p-7 shadow-2xl sm:p-9 lg:flex-row lg:items-center">
         <div>
           <div class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#00ace5]">
             <span class="h-2 w-2 rounded-full bg-[#00ace5]"></span>
@@ -260,20 +254,16 @@
 
       <div class="grid grid-cols-1 gap-12 border-b border-white/10 pb-14 md:grid-cols-2 lg:grid-cols-12">
         <div class="lg:col-span-4">
-          <a href="index.html" class="inline-flex items-center gap-3">
-            <div class="flex h-9 w-9 items-center justify-center rounded-xl border border-[#00ace5]/40 bg-[#00ace5]/10 text-[#00ace5]">
-              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-            </div>
-            <div>
-              <span class="block text-lg font-bold tracking-wider text-white"><span class="text-[#00ace5]">DALLAS</span> MINIBUSES</span>
-              <span class="block text-[10px] font-medium uppercase tracking-[0.22em] text-slate-400">&amp; Limousines UK</span>
-            </div>
+          <a href="index.html" class="inline-flex items-center rounded-2xl bg-white px-4 py-2.5 shadow-lg transition hover:scale-[1.02]">
+            <img
+              src="public/images/fastline-logo.png"
+              alt="Fastline Travel Executive"
+              class="h-16 w-auto object-contain sm:h-20"
+            />
           </a>
 
           <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-400">
-            At Dallas Limousines &amp; Minibuses, we epitomise elegance, safety, and punctuality. From executive 12–24 seater Sprinters to 33-seat touring coaches, we elevate every UK journey.
+            At Fastline Travel Executive, we epitomise elegance, safety, and punctuality. From executive 12–24 seater Sprinters to 33-seat touring coaches, we elevate every UK journey.
           </p>
 
           <div class="mt-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-[11px] font-medium text-slate-200">
@@ -354,28 +344,8 @@
         </div>
       </div>
 
-      <div class="mt-8 flex flex-col gap-5 border-b border-white/5 pb-7 text-xs md:flex-row md:items-center md:justify-between">
-        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[11px]">
-          <span class="font-semibold uppercase tracking-widest text-slate-500">Partner Network:</span>
-          <a href="https://sheffieldlimohire.co.uk/" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">Sheffield Limousine Hire</a>
-          <span class="text-white/15">•</span>
-          <a href="https://groundlinktravel.com/" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">Groundlink Travel</a>
-          <span class="text-white/15">•</span>
-          <a href="https://5thavenuelimousines.co.uk/" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">5th Limousine Hire</a>
-        </div>
-        <a
-          href="#"
-          class="inline-flex items-center gap-2 self-start rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[11px] font-semibold text-slate-300 transition hover:border-[#00ace5] hover:text-[#00ace5]"
-        >
-          Back to Top
-          <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
-          </svg>
-        </a>
-      </div>
-
       <div class="mt-6 flex flex-col items-center justify-between gap-4 text-[11px] text-slate-500 sm:flex-row">
-        <p>© All Rights Reserved 2026 Dallas Limousines &amp; Minibuses Ltd.</p>
+        <p>© All Rights Reserved 2026 Fastline Travel Executive Ltd.</p>
         <div class="flex flex-wrap justify-center gap-5">
           <a href="https://dallaslimousines.co.uk/privacy.php" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">Privacy Policy</a>
           <a href="https://dallaslimousines.co.uk/cookie.php" target="_blank" rel="noopener" class="hover:text-[#00ace5] transition">Cookie Policy</a>
@@ -423,6 +393,6 @@
       </div>
     </div>
   </div>
-  <script src="assets/app.js?v=20261219-2"></script>
+  <script src="assets/app.js?v=20261223-1"></script>
 </body>
 </html>
