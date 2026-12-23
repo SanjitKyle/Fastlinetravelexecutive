@@ -302,36 +302,48 @@ const CAPACITY_CONFIGS = {
 const CABIN_SHOWCASE = {
   minibus: {
     image: 'public/images/minibus-interior.jpg',
-    tag: '14–16 Seater VIP Cabin',
-    title: 'Private-Jet Calm on Every Motorway',
+    tag: '16-Seater',
+    specLabel: 'Minibus Specification',
+    seatsHtml: '16 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
+    seatsDesc: 'Reclining Leather Passenger Seats',
+    bags: '16 Bags',
+    bagsDesc: 'Large Suitcases',
+    cta: 'Book 16-Seat Minibus →',
+    title: 'First-Class Comfort on Every UK Journey',
     description:
-      'Step inside a whisper-quiet cabin upholstered in diamond-quilted Nappa leather. Engineered for effortless productivity and group celebration with walnut tables, 5G Wi-Fi, chilled refreshments, and subtle cyan & warm ceiling lighting.',
+      'Spacious, air-conditioned Mercedes-Benz Sprinter minibuses designed for airport transfers, corporate travel, weddings, and group trips across the UK.',
     highlights: [
-      'Individual reclining captain chairs with 3-point seatbelts',
-      'High-speed 5G Wi-Fi, 43" Smart TV & HDMI presentation link',
-      'Chilled refreshment cabinet & USB-C charging at every seat',
-      'Tinted acoustic privacy glass for discreet travel'
+      'Extra-legroom padded leather seats with armrests and 3-point seatbelts',
+      'Full air conditioning, folding tables & USB/240V sockets at every row',
+      'Dedicated rear boot for 16 suitcases, free Wi-Fi & chilled bottled water',
+      'Tinted privacy windows and smooth long-distance suspension'
     ],
     hotspot: {
-      title: 'Click any cabin hotspot to inspect',
-      detail: 'Diamond Nappa recliners, walnut conference table, 43" Smart OLED screen, and ambient cyan LED lighting.'
+      title: 'Click any minibus feature to inspect',
+      detail: 'Reclining leather seats, air conditioning, USB charging, luggage bay & free Wi-Fi.'
     }
   },
   boardroom: {
-    image: 'public/images/minibus-interior-boardroom.jpg',
-    tag: '12-Seater Conference Lounge',
-    title: 'Executive Boardroom on Wheels',
+    image: 'public/images/fleet-coach-28seat.jpg',
+    tag: '24–33 Seater',
+    specLabel: 'Mini-Coach Specification',
+    seatsHtml: '24–33 <span class="text-base font-sans font-medium text-[#00ace5]">Seats</span>',
+    seatsDesc: 'Executive Touring Coach Seating',
+    bags: '30+ Bags',
+    bagsDesc: 'Underfloor Hold',
+    cta: 'Book Mini-Coach →',
+    title: 'Spacious Touring Mini-Coaches',
     description:
-      'Built for roadshows, C-suite delegations, and luxury VIP touring—featuring face-to-face charcoal & tan club seats, a polished central walnut table, 43" presentation display, and acoustic insulation.',
+      'Ideal for larger airport groups, wedding guests, corporate events, and UK day tours—with comfortable reclining seats, air conditioning, and deep luggage lockers.',
     highlights: [
-      'Face-to-face quilted charcoal & tan Nappa club seating',
-      'Full walnut boardroom table with stainless drink holders',
-      '43" Smart bulkhead monitor with wireless HDMI screen share',
-      'Dedicated Nespresso bar, dual-SIM 5G Wi-Fi & 240V power'
+      '24, 28 & 33 reclining leather passenger seats with 3-point belts',
+      'Full climate control, overhead reading lights & USB charging',
+      'Large underfloor luggage compartment for suitcases & golf bags',
+      'Experienced licensed coach driver for UK & airport journeys'
     ],
     hotspot: {
-      title: 'Executive Conference Table & 43" Display',
-      detail: 'Full walnut boardroom table, wireless HDMI screen share, and charcoal-tan club seating.'
+      title: '24–33 Seat Executive Mini-Coach',
+      detail: 'Spacious group seating, full air conditioning, and extra-large luggage lockers.'
     }
   }
 };
@@ -947,8 +959,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const renderConsoleRows = (highlights) => {
     if (!cabinList) return;
-    const labels = ['01 · Ergonomics', '02 · Productivity', '03 · Hospitality'];
-    const titles = ['Signature Seating', 'Conference Setup', 'VIP Amenities & 5G'];
+    const labels = ['01 · Seating', '02 · Comfort & Power', '03 · Luggage & Onboard'];
+    const titles = ['Reclining Leather Seats', 'Climate Control & Charging', 'Luggage Boot & Free Wi-Fi'];
     cabinList.innerHTML = highlights.slice(0, 3)
       .map(
         (item, i) => `
@@ -978,7 +990,7 @@ document.addEventListener('DOMContentLoaded', () => {
         cabinSplitOverlay?.classList.remove('hidden');
         cabinSplitRange?.classList.remove('hidden');
         cabinSingleChrome?.classList.add('hidden');
-        if (cabinDesc) cabinDesc.textContent = 'Drag the cyan handle across the cabin frame to compare the 16-Seat Cream Nappa Cabin against the 12-Seat Walnut Boardroom.';
+        if (cabinDesc) cabinDesc.textContent = 'Drag the slider across the frame to compare our 16-Seat Executive Minibus against our 28-Seat Touring Mini-Coach.';
         return;
       }
 
@@ -995,6 +1007,18 @@ document.addEventListener('DOMContentLoaded', () => {
         cabinTag.textContent = data.tag;
         retriggerHeadingWords(cabinTitle, data.title, 65);
         cabinDesc.textContent = data.description;
+        const specLabelEl = document.getElementById('cabin-spec-label');
+        const specSeatsEl = document.getElementById('cabin-spec-seats');
+        const specSeatsDescEl = document.getElementById('cabin-spec-seats-desc');
+        const specBagsEl = document.getElementById('cabin-spec-bags');
+        const specBagsDescEl = document.getElementById('cabin-spec-bags-desc');
+        const bookBtnEl = document.getElementById('cabin-book-btn');
+        if (specLabelEl && data.specLabel) specLabelEl.textContent = data.specLabel;
+        if (specSeatsEl && data.seatsHtml) specSeatsEl.innerHTML = data.seatsHtml;
+        if (specSeatsDescEl && data.seatsDesc) specSeatsDescEl.textContent = data.seatsDesc;
+        if (specBagsEl && data.bags) specBagsEl.textContent = data.bags;
+        if (specBagsDescEl && data.bagsDesc) specBagsDescEl.textContent = data.bagsDesc;
+        if (bookBtnEl && data.cta) bookBtnEl.textContent = data.cta;
         renderConsoleRows(data.highlights);
         cabinImg.style.opacity = '1';
       }, 150);
